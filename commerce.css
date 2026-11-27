@@ -5630,3 +5630,11 @@ body[data-page="article"] .article-hero-media img {
   body[data-page="article"] .article-hero-media img { max-height: 70vh; }
 }
 /* OC-HERO-SEM-CORTE-END */
+
+/* OC-STORE-ANCORAS-START — saltos para secções da loja (ex.: "Ver melhores opções" → #mais-procurados)
+   não ficam escondidos atrás do cabeçalho fixo (96 px no desktop, ~86 px no mobile). 2026-11-27. */
+body[data-page="store"] section[id] { scroll-margin-top: 112px; }
+@media (max-width: 1100px) {
+  body[data-page="store"] section[id] { scroll-margin-top: 100px; }
+}
+/* OC-STORE-ANCORAS-END */
