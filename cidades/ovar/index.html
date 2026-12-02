@@ -435,6 +435,19 @@
     }
     .tag.is-closed { color: var(--muted); }
 
+    .barber-grid > .card.is-destaque {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px rgba(227, 168, 99, 0.6), 0 0 32px rgba(227, 168, 99, 0.3);
+      animation: oc-destaque 1.4s ease-out 2;
+    }
+    @keyframes oc-destaque {
+      0% { box-shadow: 0 0 0 2px rgba(227, 168, 99, 0.6), 0 0 0 rgba(227, 168, 99, 0); }
+      50% { box-shadow: 0 0 0 4px rgba(227, 168, 99, 0.85), 0 0 48px rgba(227, 168, 99, 0.5); }
+      100% { box-shadow: 0 0 0 2px rgba(227, 168, 99, 0.6), 0 0 32px rgba(227, 168, 99, 0.3); }
+    }
+    @media (prefers-reduced-motion: reduce) { .barber-grid > .card.is-destaque { animation: none; } }
+    .tag.tag-destaque { background: #C8873A; border-color: #C8873A; color: #17130D; font-weight: 800; }
+
   </style>
   <link rel="stylesheet" href="../../mobile-nav.css" />
   <script src="../../mobile-nav.js" defer></script>
@@ -442,7 +455,7 @@
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"OndeCortar.pt","item":"https://ondecortar.pt/"},{"@type":"ListItem","position":2,"name":"Cidades","item":"https://ondecortar.pt/cidades/"},{"@type":"ListItem","position":3,"name":"Ovar","item":"https://ondecortar.pt/cidades/ovar/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Barbearias em Ovar","description":"Barbearias em Ovar com morada, horário e mapa. Encontra o barbeiro certo, vê como chegar e escolhe onde cortar o cabelo no OndeCortar.pt.","url":"https://ondecortar.pt/cidades/ovar/"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Barbearias em Ovar","itemListElement":[{"@type":"ListItem","position":1,"url":"https://ondecortar.pt/barbearias/barbearia-biel/","name":"Barbearia Biel"},{"@type":"ListItem","position":2,"url":"https://ondecortar.pt/barbearias/barbearia-do-parreira/","name":"Barbearia Do Parreira"},{"@type":"ListItem","position":3,"url":"https://ondecortar.pt/barbearias/barbearia-silverio-ovar/","name":"Barbearia Silvério – Ovar"},{"@type":"ListItem","position":4,"url":"https://ondecortar.pt/barbearias/barber-s-house/","name":"Barber's House"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Barbearias em Ovar","itemListElement":[{"@type":"ListItem","position":1,"url":"https://ondecortar.pt/barbearias/barbearia-biel/","name":"Barbearia Biel"},{"@type":"ListItem","position":2,"url":"https://ondecortar.pt/barbearias/barbearia-do-parreira/","name":"Barbearia Do Parreira"},{"@type":"ListItem","position":3,"url":"https://ondecortar.pt/barbearias/barbearia-jr-joel-rocha/","name":"Barbearia JR (Joel Rocha)"},{"@type":"ListItem","position":4,"url":"https://ondecortar.pt/barbearias/barbearia-silverio-ovar/","name":"Barbearia Silvério – Ovar"},{"@type":"ListItem","position":5,"url":"https://ondecortar.pt/barbearias/barber-s-house/","name":"Barber's House"}]}</script>
 </head>
 <body>
 
@@ -496,7 +509,7 @@
           </div>
           <span class="eyebrow">Página de cidade</span>
           <h1>Barbearias em Ovar</h1>
-          <p>Esta página reúne 4 barbearias já listadas em Ovar, no distrito de Aveiro. Podes comparar moradas, telefones, mapa e links úteis antes de escolher. Neste momento, 4 fichas mostram telefone e 1 ficha mostra presença online. Nenhuma indica ainda marcação online: o contacto faz-se por telefone ou pelas redes sociais.</p>
+          <p>Esta página reúne 5 barbearias já listadas em Ovar, no distrito de Aveiro. Podes comparar moradas, telefones, mapa e links úteis antes de escolher. Neste momento, 5 fichas mostram telefone e 2 fichas mostram presença online. Nenhuma indica ainda marcação online: o contacto faz-se por telefone ou pelas redes sociais.</p>
           <div class="location-compact"><span><strong>Cidade:</strong> <a href="../../cidades/ovar/">Ovar</a></span><span><strong>Distrito:</strong> Aveiro</span></div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#lista-barbearias">Ver barbearias</a>
@@ -505,8 +518,8 @@
         </div>
         <aside class="summary-panel">
           <div class="summary-row"><span>Cidade</span>Ovar</div><div class="summary-row"><span>Distrito</span>Aveiro</div>
-          <div class="summary-row"><span>Total listado</span>4 fichas</div>
-          <div class="summary-row"><span>Última atualização</span>13 de outubro de 2026</div>
+          <div class="summary-row"><span>Total listado</span>5 fichas</div>
+          <div class="summary-row"><span>Última atualização</span>2 de dezembro de 2026</div>
           <div class="summary-row"><span>Exploração rápida</span><a href="#lista-barbearias">Perfis individuais</a></div>
         </aside>
       </div>
@@ -560,6 +573,17 @@
     <div class="card-actions">
       <a class="btn btn-secondary" href="../../barbearias/barbearia-do-parreira/">Ver perfil</a>
       <a class="btn btn-primary" href="tel:+351915294407">Ligar agora</a>
+    </div>
+  </article>
+  <article class="card" data-oc-week="[[[&quot;09:00&quot;,&quot;15:00&quot;]],[[&quot;08:30&quot;,&quot;20:00&quot;]],[[&quot;08:30&quot;,&quot;20:00&quot;]],[[&quot;08:30&quot;,&quot;20:00&quot;]],[[&quot;08:30&quot;,&quot;20:00&quot;]],[[&quot;08:00&quot;,&quot;17:00&quot;]],[]]" data-oc-lat="40.9514056" data-oc-lng="-8.6242511">
+    <div class="location-compact"><span><strong>Cidade:</strong> <a href="../../cidades/ovar/">Ovar</a></span><span><strong>Distrito:</strong> Aveiro</span></div>
+    <div class="tag-row"><span class="tag" data-oc-status>Horário disponível</span><span class="tag" data-oc-distance hidden></span></div>
+    <h3><a href="../../barbearias/barbearia-jr-joel-rocha/">Barbearia JR (Joel Rocha)</a></h3>
+    <p>Ficha com telefone, horário e morada para consultar rapidamente.</p>
+    <p><strong>Morada:</strong> Av. 29 de Março 102, 3885-443 Esmoriz</p>
+    <div class="card-actions">
+      <a class="btn btn-secondary" href="../../barbearias/barbearia-jr-joel-rocha/">Ver perfil</a>
+      <a class="btn btn-primary" href="tel:+351913244858">Ligar agora</a>
     </div>
   </article>
   <article class="card" data-oc-lat="40.8605" data-oc-lng="-8.6259">
@@ -639,6 +663,45 @@
       </div>
     </div>
   </footer>
+<script>
+(function () {
+  var grid = document.querySelector("#lista-barbearias .barber-grid");
+  if (!grid || !window.URLSearchParams) return;
+  var params = new URLSearchParams(location.hash.slice(1));
+  var slugs = (params.get("destacar") || "").split(",").filter(Boolean);
+  if (!slugs.length) return;
+  var label = (params.get("em") || "").slice(0, 60);
+  var marked = [];
+  [].slice.call(grid.querySelectorAll(".card")).forEach(function (card) {
+    var link = card.querySelector("h3 a");
+    var m = link && link.getAttribute("href").match(/barbearias\/([^/]+)\/$/);
+    if (!m || slugs.indexOf(m[1]) === -1) return;
+    card.classList.add("is-destaque");
+    if (label) {
+      var tag = document.createElement("span");
+      tag.className = "tag tag-destaque";
+      tag.textContent = "Em " + label;
+      var row = card.querySelector(".tag-row");
+      if (row) {
+        row.insertBefore(tag, row.firstChild);
+      } else {
+        row = document.createElement("div");
+        row.className = "tag-row";
+        row.appendChild(tag);
+        card.insertBefore(row, card.querySelector("h3"));
+      }
+    }
+    marked.push(card);
+  });
+  if (!marked.length) return;
+  marked.slice().reverse().forEach(function (card) { grid.insertBefore(card, grid.firstChild); });
+  // Depois do load e com folga: o browser ainda mexe no scroll por causa do # da página
+  function go() {
+    setTimeout(function () { marked[0].scrollIntoView({ block: "center", behavior: "smooth" }); }, 300);
+  }
+  if (document.readyState === "complete") go(); else window.addEventListener("load", go);
+})();
+</script>
 <script>
 (function () {
   var box = document.querySelector("[data-oc-filters]");

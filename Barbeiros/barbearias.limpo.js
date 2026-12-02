@@ -37919,23 +37919,35 @@ const barbearias = [
     "telefone": "+351 937 372 067",
     "email": null,
     "website": "https://sites.appbarber.com.br/pettisbarbearia-y5w3",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/pettisbarbearia/",
     "facebook": null,
     "booking": null,
     "google_maps": "https://www.google.com/maps/place/?q=place_id:ChIJ535ceyiPJA0R_GKYNqSw_3M",
-    "horario": null,
+    "horario": "Seg-Sex 9h-21h; Sáb 9h-20h",
     "horario_fonte": null,
+    "precos": {
+      "corte": 13,
+      "barba": 7,
+      "corte_barba": 20,
+      "fonte": {
+        "nome": "Barbearia",
+        "url": "https://www.instagram.com/pettisbarbearia/",
+        "data": "2026-12-01"
+      }
+    },
     "observacoes": null,
+    "nota_interna": "Atualizada pelo dono no formulário (atualizar-ficha), 01/12/2026 18:04: Instagram @pettisbarbearia, horário (Seg-Sex 9h-21h, Sáb 9h-20h) e preços (corte 13 €, barba 7 €, corte + barba 20 €). Telefone igual. Morada do formulário com «Centro comercial natro portuguesa. Loja» — nome do centro comercial por confirmar, a morada pública fica a do Google Maps (mesma rua e número). O horário do Maps a 02/12 era incoerente (sábado até às 0h, domingo 0h-8h, segunda fechado): fica o do dono. Email do formulário é privado.",
     "coords": [
       41.2030575,
       -8.3284477
     ],
     "mostrar_no_mapa": true,
-    "ultima_validacao": "2026-10-17",
+    "ultima_validacao": "2026-12-01",
     "status": "confirmado",
     "qualidade_ficha": "media",
     "fontes": [
-      "https://www.google.com/maps/place/?q=place_id:ChIJ535ceyiPJA0R_GKYNqSw_3M"
+      "https://www.google.com/maps/place/?q=place_id:ChIJ535ceyiPJA0R_GKYNqSw_3M",
+      "Formulário do dono (registar.html), 2026-12-01"
     ]
   },
   {
@@ -42605,6 +42617,374 @@ const barbearias = [
     "fontes": [
       "https://barbearia27deagosto.pt/",
       "https://maps.google.com/?cid=10540818458543667961"
+    ]
+  },
+  {
+    "nome": "Barbearia dos Redondos",
+    "slug": "barbearia-dos-redondos",
+    "distrito": "Setúbal",
+    "concelho": "Seixal",
+    "freguesia": "Fernão Ferro",
+    "city": "Seixal",
+    "zone": "Fernão Ferro",
+    "morada": "Av. dos Redondos 44, Loja B, 2865-496 Fernão Ferro, Seixal",
+    "codigo_postal": "2865-496",
+    "telefone": "+351 926 005 830",
+    "email": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=13738606642358886469",
+    "horario": "Seg-Sex 9h-13h e 15h-19h; Sáb 8h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=13738606642358886469",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"barbearia redondos\", 10 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps.",
+    "coords": [
+      38.5772663,
+      -9.07946
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=13738606642358886469"
+    ]
+  },
+  {
+    "nome": "VM Barbearia",
+    "slug": "vm-barbearia",
+    "distrito": null,
+    "concelho": null,
+    "freguesia": null,
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua de Costa Cabral, 4200-209 Porto",
+    "codigo_postal": null,
+    "telefone": "+351 922 011 151",
+    "email": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=10198276125515135909",
+    "horario": null,
+    "horario_fonte": null,
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"vm barbearia\", 9 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps. Horário do Maps incoerente a 02/12 (sexta 0h-20h): fica vazio. Morada sem número no Maps.",
+    "coords": [
+      41.1649677,
+      -8.5999311
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "media",
+    "fontes": [
+      "https://maps.google.com/?cid=10198276125515135909"
+    ]
+  },
+  {
+    "nome": "JRC BARBEARIA",
+    "slug": "jrc-barbearia",
+    "distrito": "Braga",
+    "concelho": "Vila Nova de Famalicão",
+    "freguesia": null,
+    "city": "Vila Nova de Famalicão",
+    "zone": "Ribeirão",
+    "morada": "Complexo Habitacional de Bragadela 24, 4760-706 Ribeirão",
+    "codigo_postal": "4760-706",
+    "telefone": "+351 919 510 571",
+    "email": null,
+    "website": "https://jrcbarbearia.buk.pt",
+    "instagram": null,
+    "facebook": null,
+    "booking": "https://jrcbarbearia.buk.pt",
+    "google_maps": "https://maps.google.com/?cid=15700346706988296488",
+    "horario": "Seg 14h-20h; Ter-Sex 9h-12h30 e 14h-20h; Sáb 8h30-12h30 e 14h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=15700346706988296488",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"jrc barbearia\", 9 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps. Página do Buk com «Marcações Online» a 02/12.",
+    "coords": [
+      41.3527439,
+      -8.5545346
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=15700346706988296488",
+      "https://jrcbarbearia.buk.pt"
+    ]
+  },
+  {
+    "nome": "Barbearia Mondego",
+    "slug": "barbearia-mondego",
+    "distrito": "Aveiro",
+    "concelho": "Santa Maria da Feira",
+    "freguesia": null,
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "R. Dr. Henrique Veiga Macedo 8, R/C, 4520-215 Santa Maria da Feira",
+    "codigo_postal": null,
+    "telefone": "+351 915 789 518",
+    "email": null,
+    "website": "https://barbearia-mondego.buk.pt",
+    "instagram": null,
+    "facebook": null,
+    "booking": "https://barbearia-mondego.buk.pt",
+    "google_maps": "https://maps.google.com/?cid=3802921027123585926",
+    "horario": "Ter-Sex 9h-12h e 14h-19h; Sáb 9h-12h e 14h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=3802921027123585926",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"barbearia mondego\", 6 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps. Categoria no Maps «Salão de beleza», mas o nome e o Buk são de barbearia. Edifício Veigas Macedo.",
+    "coords": [
+      40.9272342,
+      -8.5528156
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=3802921027123585926",
+      "https://barbearia-mondego.buk.pt"
+    ]
+  },
+  {
+    "nome": "João Marcos Barbearia e Academia",
+    "slug": "joao-marcos-barbearia-e-academia",
+    "distrito": "Setúbal",
+    "concelho": "Setúbal",
+    "freguesia": "São Lourenço",
+    "city": "Azeitão",
+    "zone": "São Lourenço",
+    "morada": "R. José Augusto Coelho 119, São Lourenço, 2925-543 Azeitão",
+    "codigo_postal": "2925-543",
+    "telefone": "+351 916 436 799",
+    "email": null,
+    "website": null,
+    "instagram": "https://www.instagram.com/joaomarcos.sd/",
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=7320866730426774825",
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=7320866730426774825",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"joão marcos barbearia e academia são lourenço\", 6 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps.",
+    "coords": [
+      38.5165902,
+      -9.018546
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=7320866730426774825"
+    ]
+  },
+  {
+    "nome": "Barbearia 23 de Junho",
+    "slug": "barbearia-23-de-junho",
+    "distrito": null,
+    "concelho": null,
+    "freguesia": null,
+    "city": "Vila do Conde",
+    "zone": null,
+    "morada": "Av. Infante Dom Henrique 284, 4480-670 Vila do Conde",
+    "codigo_postal": null,
+    "telefone": "+351 927 302 722",
+    "email": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=15181657288836826293",
+    "horario": "Seg-Sex 9h30-12h30 e 14h-19h30; Sáb 9h-12h30 e 14h-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=15181657288836826293",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"barbearia 23 de junho\", 5 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps.",
+    "coords": [
+      41.3607524,
+      -8.7575557
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=15181657288836826293"
+    ]
+  },
+  {
+    "nome": "Barbearia 108",
+    "slug": "barbearia-108",
+    "distrito": null,
+    "concelho": null,
+    "freguesia": null,
+    "city": "Porto",
+    "zone": null,
+    "morada": "R. do Covelo 108, 4200-238 Porto",
+    "codigo_postal": null,
+    "telefone": "+351 911 010 273",
+    "email": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=14351476288893370249",
+    "horario": "Seg-Ter 10h-19h30; Qui-Sex 10h-19h30; Sáb 10h-18h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=14351476288893370249",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"barbearia 108\", 4 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps. O Maps liga a topsalao.com (página geral da plataforma): sem website.",
+    "coords": [
+      41.1666463,
+      -8.6078899
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=14351476288893370249"
+    ]
+  },
+  {
+    "nome": "Andorinha Barbershop",
+    "slug": "andorinha-barbershop",
+    "distrito": null,
+    "concelho": null,
+    "freguesia": null,
+    "city": "Póvoa de Varzim",
+    "zone": null,
+    "morada": "Tv. da Senra 30, 4490-686 Póvoa de Varzim",
+    "codigo_postal": null,
+    "telefone": "+351 252 217 049",
+    "email": null,
+    "website": "https://andorinhabarbershop.com/",
+    "instagram": null,
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=8456538882477111335",
+    "horario": "Seg-Sex 10h-19h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=8456538882477111335",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"andorinha barbershop\", 4 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps.",
+    "coords": [
+      41.3820305,
+      -8.7632891
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=8456538882477111335"
+    ]
+  },
+  {
+    "nome": "Estilos Barbearia Santo André",
+    "slug": "estilos-barbearia-santo-andre",
+    "distrito": "Setúbal",
+    "concelho": "Santiago do Cacém",
+    "freguesia": null,
+    "city": "Santiago do Cacém",
+    "zone": "Vila Nova de Santo André",
+    "morada": "R. do Mercado, Loja F, 7500-170 Vila Nova de Santo André",
+    "codigo_postal": "7500-170",
+    "telefone": "+351 269 758 301",
+    "email": null,
+    "website": null,
+    "instagram": "https://www.instagram.com/geraldorocha211/",
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=2099044350398388747",
+    "horario": "Seg-Sex 9h-13h e 15h-20h; Sáb 9h-13h e 15h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=2099044350398388747",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"estilos barbearia santo andré\", 4 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps. O Maps não escreve a localidade depois do CP; 7500 = Vila Nova de Santo André.",
+    "coords": [
+      38.0597676,
+      -8.7868386
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=2099044350398388747"
+    ]
+  },
+  {
+    "nome": "Barbearia JR (Joel Rocha)",
+    "slug": "barbearia-jr-joel-rocha",
+    "distrito": "Aveiro",
+    "concelho": "Ovar",
+    "freguesia": "Esmoriz",
+    "city": "Ovar",
+    "zone": "Esmoriz",
+    "morada": "Av. 29 de Março 102, 3885-443 Esmoriz",
+    "codigo_postal": "3885-443",
+    "telefone": "+351 913 244 858",
+    "email": null,
+    "website": "https://barbeariajr.pt/",
+    "instagram": null,
+    "facebook": null,
+    "booking": null,
+    "google_maps": "https://maps.google.com/?cid=272697686719112497",
+    "horario": "Seg 9h-15h; Ter-Sex 8h30-20h; Sáb 8h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "url": "https://maps.google.com/?cid=272697686719112497",
+      "data": "2026-12-02"
+    },
+    "observacoes": null,
+    "nota_interna": "Lote 9 (2026-12-02): procurada pelo nome no Google (\"joel rocha barbearia\", 4 impressões da homepage em 28 dias, Search Console). Dados da ficha do Google Maps. No Maps: «Barbearia JR (joel rocha)».",
+    "coords": [
+      40.9514056,
+      -8.6242511
+    ],
+    "mostrar_no_mapa": true,
+    "ultima_validacao": "2026-12-02",
+    "status": "confirmado",
+    "qualidade_ficha": "alta",
+    "fontes": [
+      "https://maps.google.com/?cid=272697686719112497"
     ]
   }
 ];

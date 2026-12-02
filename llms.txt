@@ -1,13 +1,13 @@
 # OndeCortar.pt
 
-> Diretório independente de barbearias em Portugal (continente, Madeira e Açores): 1111 barbearias em 322 cidades e localidades, com morada, contactos públicos, horário quando conhecido e localização no mapa. Gratuito para quem pesquisa e para as barbearias. Inclui também uma revista de guias de barba e cabelo e uma loja de recomendações de produtos (links afiliados da Amazon.es, assinalados).
+> Diretório independente de barbearias em Portugal (continente, Madeira e Açores): 1121 barbearias em 322 cidades e localidades, com morada, contactos públicos, horário quando conhecido e localização no mapa. Gratuito para quem pesquisa e para as barbearias. Inclui também uma revista de guias de barba e cabelo e uma loja de recomendações de produtos (links afiliados da Amazon.es, assinalados).
 
 Notas para quem cita este site:
 
 - Cada barbearia tem uma página própria em https://ondecortar.pt/barbearias/{slug}/ com dados estruturados schema.org HairSalon.
 - Os dados vêm de informação pública (site, redes sociais e páginas de marcação da própria barbearia, Google Maps, OpenStreetMap) e são revistos manualmente; cada perfil mostra a data da última validação e, quando o horário vem de fonte externa (Fresha, Booksy, Google Maps ou OpenStreetMap), qual e quando foi consultada. Horários e preços devem ser confirmados com a barbearia.
 - O OndeCortar.pt não mostra avaliações nem estrelas e não faz rankings pagos.
-- Dados atualizados a 2026-11-17.
+- Dados atualizados a 2026-12-02.
 
 ## Diretório
 
@@ -18,17 +18,17 @@ Notas para quem cita este site:
 ## Barbearias por cidade
 
 - [Barbearias em Lisboa](https://ondecortar.pt/cidades/lisboa/): 30 barbearias
-- [Barbearias no Porto](https://ondecortar.pt/cidades/porto/): 19 barbearias
+- [Barbearias no Porto](https://ondecortar.pt/cidades/porto/): 21 barbearias
 - [Barbearias em Évora](https://ondecortar.pt/cidades/evora/): 18 barbearias
 - [Barbearias em Coimbra](https://ondecortar.pt/cidades/coimbra/): 17 barbearias
 - [Barbearias em Braga](https://ondecortar.pt/cidades/braga/): 16 barbearias
+- [Barbearias na Póvoa de Varzim](https://ondecortar.pt/cidades/povoa-de-varzim/): 14 barbearias
 - [Barbearias em Ponta Delgada](https://ondecortar.pt/cidades/ponta-delgada/): 13 barbearias
-- [Barbearias na Póvoa de Varzim](https://ondecortar.pt/cidades/povoa-de-varzim/): 13 barbearias
 - [Barbearias em Leiria](https://ondecortar.pt/cidades/leiria/): 11 barbearias
 - [Barbearias em Vila Nova de Gaia](https://ondecortar.pt/cidades/vila-nova-de-gaia/): 11 barbearias
 - [Barbearias em Vila Real](https://ondecortar.pt/cidades/vila-real/): 11 barbearias
 - [Barbearias na Póvoa de Lanhoso](https://ondecortar.pt/cidades/povoa-de-lanhoso/): 10 barbearias
-- [Barbearias em Vila Nova de Famalicão](https://ondecortar.pt/cidades/vila-nova-de-famalicao/): 9 barbearias
+- [Barbearias em Vila Nova de Famalicão](https://ondecortar.pt/cidades/vila-nova-de-famalicao/): 10 barbearias
 - [Barbearias no Funchal](https://ondecortar.pt/cidades/funchal/): 8 barbearias
 - [Barbearias em Guimarães](https://ondecortar.pt/cidades/guimaraes/): 8 barbearias
 - [Barbearias na Ilha Terceira](https://ondecortar.pt/cidades/ilha-terceira/): 8 barbearias
@@ -43,6 +43,7 @@ Notas para quem cita este site:
 - [Barbearias em Oliveira de Azeméis](https://ondecortar.pt/cidades/oliveira-de-azemeis/): 7 barbearias
 - [Barbearias em Ponte de Lima](https://ondecortar.pt/cidades/ponte-de-lima/): 7 barbearias
 - [Barbearias em Torres Novas](https://ondecortar.pt/cidades/torres-novas/): 7 barbearias
+- [Barbearias em Vila do Conde](https://ondecortar.pt/cidades/vila-do-conde/): 7 barbearias
 - [Barbearias em Almada](https://ondecortar.pt/cidades/almada/): 6 barbearias
 - [Barbearias em Fafe](https://ondecortar.pt/cidades/fafe/): 6 barbearias
 - [Barbearias na Figueira da Foz](https://ondecortar.pt/cidades/figueira-da-foz/): 6 barbearias
@@ -53,7 +54,6 @@ Notas para quem cita este site:
 - [Barbearias em Rio Tinto](https://ondecortar.pt/cidades/rio-tinto/): 6 barbearias
 - [Barbearias em Sesimbra](https://ondecortar.pt/cidades/sesimbra/): 6 barbearias
 - [Barbearias em Tavira](https://ondecortar.pt/cidades/tavira/): 6 barbearias
-- [Barbearias em Vila do Conde](https://ondecortar.pt/cidades/vila-do-conde/): 6 barbearias
 - [Barbearias em Abrantes](https://ondecortar.pt/cidades/abrantes/): 5 barbearias
 - [Barbearias em Águeda](https://ondecortar.pt/cidades/agueda/): 5 barbearias
 - [Barbearias em Alenquer](https://ondecortar.pt/cidades/alenquer/): 5 barbearias
@@ -76,6 +76,7 @@ Notas para quem cita este site:
 - [Barbearias na Mealhada](https://ondecortar.pt/cidades/mealhada/): 5 barbearias
 - [Barbearias em Odemira](https://ondecortar.pt/cidades/odemira/): 5 barbearias
 - [Barbearias em Ourém](https://ondecortar.pt/cidades/ourem/): 5 barbearias
+- [Barbearias em Ovar](https://ondecortar.pt/cidades/ovar/): 5 barbearias
 - [Barbearias em Penafiel](https://ondecortar.pt/cidades/penafiel/): 5 barbearias
 - [Barbearias em S. João da Madeira](https://ondecortar.pt/cidades/s-joao-da-madeira/): 5 barbearias
 - [Barbearias em Samora Correia](https://ondecortar.pt/cidades/samora-correia/): 5 barbearias
@@ -111,11 +112,12 @@ Notas para quem cita este site:
 - [Barbearias na Nazaré](https://ondecortar.pt/cidades/nazare/): 4 barbearias
 - [Barbearias em Olhão](https://ondecortar.pt/cidades/olhao/): 4 barbearias
 - [Barbearias em Oliveira do Hospital](https://ondecortar.pt/cidades/oliveira-do-hospital/): 4 barbearias
-- [Barbearias em Ovar](https://ondecortar.pt/cidades/ovar/): 4 barbearias
 - [Barbearias em Paredes](https://ondecortar.pt/cidades/paredes/): 4 barbearias
 - [Barbearias no Peso da Régua](https://ondecortar.pt/cidades/peso-da-regua/): 4 barbearias
 - [Barbearias em Quarteira](https://ondecortar.pt/cidades/quarteira/): 4 barbearias
+- [Barbearias em Santa Maria da Feira](https://ondecortar.pt/cidades/santa-maria-da-feira/): 4 barbearias
 - [Barbearias em Seia](https://ondecortar.pt/cidades/seia/): 4 barbearias
+- [Barbearias no Seixal](https://ondecortar.pt/cidades/seixal/): 4 barbearias
 - [Barbearias em Tábua](https://ondecortar.pt/cidades/tabua/): 4 barbearias
 - [Barbearias na Tocha](https://ondecortar.pt/cidades/tocha/): 4 barbearias
 - [Barbearias em Tondela](https://ondecortar.pt/cidades/tondela/): 4 barbearias
@@ -132,6 +134,7 @@ Notas para quem cita este site:
 - [Barbearias em Argoncilhe](https://ondecortar.pt/cidades/argoncilhe/): 3 barbearias
 - [Barbearias em Arouca](https://ondecortar.pt/cidades/arouca/): 3 barbearias
 - [Barbearias na Azambuja](https://ondecortar.pt/cidades/azambuja/): 3 barbearias
+- [Barbearias em Azeitão](https://ondecortar.pt/cidades/azeitao/): 3 barbearias
 - [Barbearias em Belmonte](https://ondecortar.pt/cidades/belmonte/): 3 barbearias
 - [Barbearias em Benavente](https://ondecortar.pt/cidades/benavente/): 3 barbearias
 - [Barbearias na Benedita](https://ondecortar.pt/cidades/benedita/): 3 barbearias
@@ -186,13 +189,12 @@ Notas para quem cita este site:
 - [Barbearias em Rebordosa](https://ondecortar.pt/cidades/rebordosa/): 3 barbearias
 - [Barbearias em Rio Maior](https://ondecortar.pt/cidades/rio-maior/): 3 barbearias
 - [Barbearias em Sabrosa](https://ondecortar.pt/cidades/sabrosa/): 3 barbearias
-- [Barbearias em Santa Maria da Feira](https://ondecortar.pt/cidades/santa-maria-da-feira/): 3 barbearias
 - [Barbearias em Santarém](https://ondecortar.pt/cidades/santarem/): 3 barbearias
+- [Barbearias em Santiago do Cacém](https://ondecortar.pt/cidades/santiago-do-cacem/): 3 barbearias
 - [Barbearias em Santo Tirso](https://ondecortar.pt/cidades/santo-tirso/): 3 barbearias
 - [Barbearias em São Brás de Alportel](https://ondecortar.pt/cidades/sao-bras-de-alportel/): 3 barbearias
 - [Barbearias em São Pedro do Sul](https://ondecortar.pt/cidades/sao-pedro-do-sul/): 3 barbearias
 - [Barbearias em Sátão](https://ondecortar.pt/cidades/satao/): 3 barbearias
-- [Barbearias no Seixal](https://ondecortar.pt/cidades/seixal/): 3 barbearias
 - [Barbearias em Sernancelhe](https://ondecortar.pt/cidades/sernancelhe/): 3 barbearias
 - [Barbearias em Serpa](https://ondecortar.pt/cidades/serpa/): 3 barbearias
 - [Barbearias em Sever do Vouga](https://ondecortar.pt/cidades/sever-do-vouga/): 3 barbearias
@@ -215,7 +217,6 @@ Notas para quem cita este site:
 - [Barbearias em Alcântara](https://ondecortar.pt/cidades/alcantara/): 2 barbearias
 - [Barbearias em Alpiarça](https://ondecortar.pt/cidades/alpiarca/): 2 barbearias
 - [Barbearias na Amareleja](https://ondecortar.pt/cidades/amareleja/): 2 barbearias
-- [Barbearias em Azeitão](https://ondecortar.pt/cidades/azeitao/): 2 barbearias
 - [Barbearias em Baguim do Monte (Rio Tinto)](https://ondecortar.pt/cidades/baguim-do-monte-rio-tinto/): 2 barbearias
 - [Barbearias no Barreiro](https://ondecortar.pt/cidades/barreiro/): 2 barbearias
 - [Barbearias em Belas](https://ondecortar.pt/cidades/belas/): 2 barbearias
@@ -263,7 +264,6 @@ Notas para quem cita este site:
 - [Barbearias na Ribeira Grande](https://ondecortar.pt/cidades/ribeira-grande/): 2 barbearias
 - [Barbearias em Santa Cruz da Graciosa](https://ondecortar.pt/cidades/santa-cruz-da-graciosa/): 2 barbearias
 - [Barbearias em Santana](https://ondecortar.pt/cidades/santana/): 2 barbearias
-- [Barbearias em Santiago do Cacém](https://ondecortar.pt/cidades/santiago-do-cacem/): 2 barbearias
 - [Barbearias em São Bartolomeu de Messines](https://ondecortar.pt/cidades/sao-bartolomeu-de-messines/): 2 barbearias
 - [Barbearias na Torre de Dona Chama](https://ondecortar.pt/cidades/torre-de-dona-chama/): 2 barbearias
 - [Barbearias em Torre de Moncorvo](https://ondecortar.pt/cidades/torre-de-moncorvo/): 2 barbearias

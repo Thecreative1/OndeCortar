@@ -435,6 +435,19 @@
     }
     .tag.is-closed { color: var(--muted); }
 
+    .barber-grid > .card.is-destaque {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px rgba(227, 168, 99, 0.6), 0 0 32px rgba(227, 168, 99, 0.3);
+      animation: oc-destaque 1.4s ease-out 2;
+    }
+    @keyframes oc-destaque {
+      0% { box-shadow: 0 0 0 2px rgba(227, 168, 99, 0.6), 0 0 0 rgba(227, 168, 99, 0); }
+      50% { box-shadow: 0 0 0 4px rgba(227, 168, 99, 0.85), 0 0 48px rgba(227, 168, 99, 0.5); }
+      100% { box-shadow: 0 0 0 2px rgba(227, 168, 99, 0.6), 0 0 32px rgba(227, 168, 99, 0.3); }
+    }
+    @media (prefers-reduced-motion: reduce) { .barber-grid > .card.is-destaque { animation: none; } }
+    .tag.tag-destaque { background: #C8873A; border-color: #C8873A; color: #17130D; font-weight: 800; }
+
   </style>
   <link rel="stylesheet" href="../../mobile-nav.css" />
   <script src="../../mobile-nav.js" defer></script>
@@ -442,7 +455,7 @@
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"OndeCortar.pt","item":"https://ondecortar.pt/"},{"@type":"ListItem","position":2,"name":"Cidades","item":"https://ondecortar.pt/cidades/"},{"@type":"ListItem","position":3,"name":"Vila Nova de Famalicão","item":"https://ondecortar.pt/cidades/vila-nova-de-famalicao/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Barbearias em Vila Nova de Famalicão","description":"Barbearias em Vila Nova de Famalicão com morada, horário e mapa. Encontra o barbeiro certo, vê como chegar e escolhe onde cortar o cabelo no OndeCortar.pt.","url":"https://ondecortar.pt/cidades/vila-nova-de-famalicao/"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Barbearias em Vila Nova de Famalicão","itemListElement":[{"@type":"ListItem","position":1,"url":"https://ondecortar.pt/barbearias/barbearia-new-tricks/","name":"Barbearia New Tricks"},{"@type":"ListItem","position":2,"url":"https://ondecortar.pt/barbearias/capelo-gentleman-s-club/","name":"Capelo Gentleman’s Club"},{"@type":"ListItem","position":3,"url":"https://ondecortar.pt/barbearias/danniel-sampaio-barbearia/","name":"Danniel Sampaio Barbearia"},{"@type":"ListItem","position":4,"url":"https://ondecortar.pt/barbearias/don-guilherme-barbearia/","name":"Don Guilherme Barbearia"},{"@type":"ListItem","position":5,"url":"https://ondecortar.pt/barbearias/francisco-maia-barbeiro/","name":"Francisco Maia - Barbeiro"},{"@type":"ListItem","position":6,"url":"https://ondecortar.pt/barbearias/homens-da-praca/","name":"Homens da Praça"},{"@type":"ListItem","position":7,"url":"https://ondecortar.pt/barbearias/lord-jack-friends/","name":"Lord Jack & Friends"},{"@type":"ListItem","position":8,"url":"https://ondecortar.pt/barbearias/pluma-barber-shop/","name":"Pluma Barber Shop"},{"@type":"ListItem","position":9,"url":"https://ondecortar.pt/barbearias/urban-barbearia/","name":"Urban Barbearia"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Barbearias em Vila Nova de Famalicão","itemListElement":[{"@type":"ListItem","position":1,"url":"https://ondecortar.pt/barbearias/barbearia-new-tricks/","name":"Barbearia New Tricks"},{"@type":"ListItem","position":2,"url":"https://ondecortar.pt/barbearias/capelo-gentleman-s-club/","name":"Capelo Gentleman’s Club"},{"@type":"ListItem","position":3,"url":"https://ondecortar.pt/barbearias/danniel-sampaio-barbearia/","name":"Danniel Sampaio Barbearia"},{"@type":"ListItem","position":4,"url":"https://ondecortar.pt/barbearias/don-guilherme-barbearia/","name":"Don Guilherme Barbearia"},{"@type":"ListItem","position":5,"url":"https://ondecortar.pt/barbearias/francisco-maia-barbeiro/","name":"Francisco Maia - Barbeiro"},{"@type":"ListItem","position":6,"url":"https://ondecortar.pt/barbearias/homens-da-praca/","name":"Homens da Praça"},{"@type":"ListItem","position":7,"url":"https://ondecortar.pt/barbearias/jrc-barbearia/","name":"JRC BARBEARIA"},{"@type":"ListItem","position":8,"url":"https://ondecortar.pt/barbearias/lord-jack-friends/","name":"Lord Jack & Friends"},{"@type":"ListItem","position":9,"url":"https://ondecortar.pt/barbearias/pluma-barber-shop/","name":"Pluma Barber Shop"},{"@type":"ListItem","position":10,"url":"https://ondecortar.pt/barbearias/urban-barbearia/","name":"Urban Barbearia"}]}</script>
 </head>
 <body>
 
@@ -496,7 +509,7 @@
           </div>
           <span class="eyebrow">Página de cidade</span>
           <h1>Barbearias em Vila Nova de Famalicão</h1>
-          <p>Esta página reúne 9 barbearias já listadas em Vila Nova de Famalicão, no distrito de Braga. Podes comparar moradas, telefones, mapa e links úteis antes de escolher. Neste momento, 9 fichas mostram telefone e 6 fichas mostram presença online. Nenhuma indica ainda marcação online: o contacto faz-se por telefone ou pelas redes sociais.</p>
+          <p>Esta página reúne 10 barbearias já listadas em Vila Nova de Famalicão, no distrito de Braga. Podes comparar moradas, telefones, mapa e links úteis antes de escolher. Neste momento, 10 fichas mostram telefone e 6 fichas mostram presença online. Uma das opções já tem marcação online, o que facilita o primeiro contacto.</p>
           <div class="location-compact"><span><strong>Cidade:</strong> <a href="../../cidades/vila-nova-de-famalicao/">Vila Nova de Famalicão</a></span><span><strong>Distrito:</strong> Braga</span></div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#lista-barbearias">Ver barbearias</a>
@@ -505,8 +518,8 @@
         </div>
         <aside class="summary-panel">
           <div class="summary-row"><span>Cidade</span>Vila Nova de Famalicão</div><div class="summary-row"><span>Distrito</span>Braga</div>
-          <div class="summary-row"><span>Total listado</span>9 fichas</div>
-          <div class="summary-row"><span>Última atualização</span>28 de outubro de 2026</div>
+          <div class="summary-row"><span>Total listado</span>10 fichas</div>
+          <div class="summary-row"><span>Última atualização</span>2 de dezembro de 2026</div>
           <div class="summary-row"><span>Exploração rápida</span><a href="#lista-barbearias">Perfis individuais</a></div>
         </aside>
       </div>
@@ -606,6 +619,17 @@
       <a class="btn btn-primary" href="tel:+351966359038">Ligar agora</a>
     </div>
   </article>
+  <article class="card" data-oc-week="[[[&quot;14:00&quot;,&quot;20:00&quot;]],[[&quot;09:00&quot;,&quot;12:30&quot;],[&quot;14:00&quot;,&quot;20:00&quot;]],[[&quot;09:00&quot;,&quot;12:30&quot;],[&quot;14:00&quot;,&quot;20:00&quot;]],[[&quot;09:00&quot;,&quot;12:30&quot;],[&quot;14:00&quot;,&quot;20:00&quot;]],[[&quot;09:00&quot;,&quot;12:30&quot;],[&quot;14:00&quot;,&quot;20:00&quot;]],[[&quot;08:30&quot;,&quot;12:30&quot;],[&quot;14:00&quot;,&quot;20:00&quot;]],[]]" data-oc-booking="1" data-oc-lat="41.3527439" data-oc-lng="-8.5545346">
+    <div class="location-compact"><span><strong>Cidade:</strong> <a href="../../cidades/vila-nova-de-famalicao/">Vila Nova de Famalicão</a></span><span><strong>Distrito:</strong> Braga</span></div>
+    <div class="tag-row"><span class="tag" data-oc-status>Horário disponível</span><span class="tag">Marcação online</span><span class="tag" data-oc-distance hidden></span></div>
+    <h3><a href="../../barbearias/jrc-barbearia/">JRC BARBEARIA</a></h3>
+    <p>Ficha com telefone, horário e morada para consultar rapidamente.</p>
+    <p><strong>Morada:</strong> Complexo Habitacional de Bragadela 24, 4760-706 Ribeirão</p>
+    <div class="card-actions">
+      <a class="btn btn-secondary" href="../../barbearias/jrc-barbearia/">Ver perfil</a>
+      <a class="btn btn-primary" href="tel:+351919510571">Ligar agora</a>
+    </div>
+  </article>
   <article class="card" data-oc-week="[[[&quot;10:00&quot;,&quot;13:00&quot;],[&quot;14:30&quot;,&quot;19:00&quot;]],[[&quot;10:00&quot;,&quot;13:00&quot;],[&quot;14:30&quot;,&quot;19:00&quot;]],[[&quot;10:00&quot;,&quot;13:00&quot;],[&quot;14:30&quot;,&quot;19:00&quot;]],[[&quot;10:00&quot;,&quot;13:00&quot;],[&quot;14:30&quot;,&quot;19:00&quot;]],[[&quot;10:00&quot;,&quot;13:00&quot;],[&quot;14:30&quot;,&quot;19:00&quot;]],[[&quot;10:00&quot;,&quot;13:00&quot;]],[]]" data-oc-lat="41.4088078" data-oc-lng="-8.5186957">
     <div class="location-compact"><span><strong>Cidade:</strong> <a href="../../cidades/vila-nova-de-famalicao/">Vila Nova de Famalicao</a></span><span><strong>Distrito:</strong> Braga</span></div>
     <div class="tag-row"><span class="tag" data-oc-status>Horário disponível</span><span class="tag" data-oc-distance hidden></span></div>
@@ -694,6 +718,45 @@
       </div>
     </div>
   </footer>
+<script>
+(function () {
+  var grid = document.querySelector("#lista-barbearias .barber-grid");
+  if (!grid || !window.URLSearchParams) return;
+  var params = new URLSearchParams(location.hash.slice(1));
+  var slugs = (params.get("destacar") || "").split(",").filter(Boolean);
+  if (!slugs.length) return;
+  var label = (params.get("em") || "").slice(0, 60);
+  var marked = [];
+  [].slice.call(grid.querySelectorAll(".card")).forEach(function (card) {
+    var link = card.querySelector("h3 a");
+    var m = link && link.getAttribute("href").match(/barbearias\/([^/]+)\/$/);
+    if (!m || slugs.indexOf(m[1]) === -1) return;
+    card.classList.add("is-destaque");
+    if (label) {
+      var tag = document.createElement("span");
+      tag.className = "tag tag-destaque";
+      tag.textContent = "Em " + label;
+      var row = card.querySelector(".tag-row");
+      if (row) {
+        row.insertBefore(tag, row.firstChild);
+      } else {
+        row = document.createElement("div");
+        row.className = "tag-row";
+        row.appendChild(tag);
+        card.insertBefore(row, card.querySelector("h3"));
+      }
+    }
+    marked.push(card);
+  });
+  if (!marked.length) return;
+  marked.slice().reverse().forEach(function (card) { grid.insertBefore(card, grid.firstChild); });
+  // Depois do load e com folga: o browser ainda mexe no scroll por causa do # da página
+  function go() {
+    setTimeout(function () { marked[0].scrollIntoView({ block: "center", behavior: "smooth" }); }, 300);
+  }
+  if (document.readyState === "complete") go(); else window.addEventListener("load", go);
+})();
+</script>
 <script>
 (function () {
   var box = document.querySelector("[data-oc-filters]");
