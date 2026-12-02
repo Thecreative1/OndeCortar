@@ -49,7 +49,7 @@ module.exports = [
     related: ["proraso-pre-barba", "proraso-creme", "nivea-men-sensitive-balsamo-after-shave"]
   },
   {
-    slug: "old-spice-captain-after-shave", name: "Old Spice Captain loção after shave (100 ml)", brand: "Old Spice", asin: "B07NLQ5X38",
+    slug: "old-spice-captain-after-shave", name: "Old Spice Captain loção after shave (100 ml)", brand: "Old Spice", asin: "B0DFWZ37SG",
     image: "imagens/produtos/old-spice-captain-after-shave.jpg", alt: "Embalagem vermelha da loção after shave Old Spice Captain",
     bestFor: "Loção clássica com perfume",
     summary: "Indicado para quem quer a loção after shave clássica, com perfume que fica, e não tem a pele sensível.",

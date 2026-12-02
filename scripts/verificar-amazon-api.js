@@ -205,6 +205,10 @@ function classify(p) {
   if (!p.api) return { nivel: "erro", motivo: "sem resposta da API" };
   if (!p.api.oferta) return { nivel: "erro", motivo: "sem oferta nova (indisponível ou só usados)" };
   const tipo = String(p.api.disponibilidade || "").toUpperCase();
+  // "Sólo queda(n) N en stock" ainda se compra: aviso, não erro (decidido a 2026-12-02)
+  if (tipo === "IN_STOCK_SCARCE") {
+    return { nivel: "aviso", motivo: `poucas unidades${p.api.mensagem ? ` — "${p.api.mensagem}"` : ""}${p.api.vendedor && !/amazon/i.test(p.api.vendedor) ? `, vendido por terceiro: ${p.api.vendedor}` : ""}` };
+  }
   if (tipo && tipo !== "IN_STOCK") {
     return { nivel: "erro", motivo: `disponibilidade ${tipo}${p.api.mensagem ? ` — "${p.api.mensagem}"` : ""}` };
   }
