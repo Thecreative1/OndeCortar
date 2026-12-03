@@ -64,7 +64,7 @@ module.exports = [
     related: ["uppercut-deluxe-matt-pomade", "american-crew-fiber", "giorgi-line-gel-extra-forte"]
   },
   {
-    slug: "american-crew-fiber", name: "American Crew Fiber", brand: "American Crew", asin: "B000FZXGDS",
+    slug: "american-crew-fiber", name: "American Crew Fiber", brand: "American Crew", asin: "B0BQCTF5BW",
     image: "imagens/produtos/american-crew-fiber.jpg", alt: "Lata de pasta para o cabelo American Crew Fiber com fixação forte e pouco brilho",
     bestFor: "Cabelo grosso, fixação forte",
     summary: "Indicada para cabelo grosso e rebelde que desfaz o penteado a meio do dia: fixação forte e pouco brilho.",
@@ -103,7 +103,7 @@ module.exports = [
     related: ["american-crew-pomade", "american-crew-fiber", "american-crew-matte-clay"]
   },
   {
-    slug: "cantu-creme-caracois", name: "Cantu Coconut Curling Cream", brand: "Cantu", asin: "B01LTIAU6A",
+    slug: "cantu-creme-caracois", name: "Cantu Coconut Curling Cream", brand: "Cantu", asin: "B0BVQV93QW",
     image: "imagens/produtos/cantu-creme-caracois.jpg", alt: "Frasco laranja de creme para caracóis Cantu Coconut Curling Cream com manteiga de karité, 340 g",
     bestFor: "Caracóis secos ou com frizz",
     summary: "Indicado para cabelo encaracolado que fica seco e com frizz: um creme sem enxaguar que define os caracóis sem os desfazer.",
