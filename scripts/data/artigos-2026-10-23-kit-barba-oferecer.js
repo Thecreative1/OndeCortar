@@ -29,7 +29,7 @@ module.exports = [
     heroActions: [["#pela-barba", "Escolher pela barba dele"], ["#o-que-traz", "Ver o que traz cada kit"]],
     quick: [
       ["Ele tem barba média ou comprida e nenhuma rotina?", "Um kit de cuidado com champô, óleo, bálsamo e escova: o Viking Revolution Sandalwood, ou o Oukzon 10 em 1, que traz também condicionador."],
-      ["Tem barba curta, de poucos dias?", "Um kit com aparador, como o King C. Gillette Beard Trimmer Kit (três pentes). Óleos e bálsamos servem pouco a barba curta."],
+      ["Tem barba curta, de poucos dias?", "Um kit com aparador, como o King C. Gillette Beard Trimmer Pro (roda de 40 comprimentos). Óleos e bálsamos servem pouco a barba curta."],
       ["Faz a barba todos os dias?", "Um kit de barbear clássico: a King C. Gillette Rotina Clássica junta máquina de segurança, pincel, creme e amaciador."],
       ["E se ele não tem barba nenhuma?", "Não ofereças um kit de barba. Um pack de rosto, como o NIVEA MEN Cuidado Completo, acerta mais."]
     ],
@@ -63,7 +63,7 @@ module.exports = [
       },
       {
         h2: "Barba curta ou de poucos dias: kit com aparador",
-        html: "<p>Óleos e bálsamos fazem pouco por uma barba de 3 mm. Aqui o que conta é <strong>manter o comprimento</strong> sem ir ao barbeiro todas as semanas.</p><p>O " + p("king-c-gillette-beard-trimmer-kit", "King C. Gillette Beard Trimmer Kit") + " é um aparador sem fios com três pentes intercambiáveis para vários comprimentos. É menos completo do que os kits com óleo e escova, e não substitui uma máquina de cortar cabelo — mas acerta em quem só quer manter a barba arrumada.</p><p>Se ele também corta o cabelo em casa, um aparador de barba não chega: vê as <a href=\"../../revista/melhores-maquinas-para-cortar-cabelo-em-casa/\">melhores máquinas para cortar cabelo em casa</a>, que servem para cabelo e barba.</p>" + amz("B08B959QTP", "king-c-gillette-beard-trimmer-kit")
+        html: "<p>Óleos e bálsamos fazem pouco por uma barba de 3 mm. Aqui o que conta é <strong>manter o comprimento</strong> sem ir ao barbeiro todas as semanas.</p><p>O " + p("king-c-gillette-beard-trimmer-pro", "King C. Gillette Beard Trimmer Pro") + " é um aparador sem fios com roda de 40 comprimentos desde 0,5 mm, pentes de degradê e cabeça de precisão, segundo a marca. É menos completo do que os kits com óleo e escova, e não substitui uma máquina de cortar cabelo — mas acerta em quem só quer manter a barba arrumada.</p><p>Se ele também corta o cabelo em casa, um aparador de barba não chega: vê as <a href=\"../../revista/melhores-maquinas-para-cortar-cabelo-em-casa/\">melhores máquinas para cortar cabelo em casa</a>, que servem para cabelo e barba.</p>" + amz("B0GBXH1BZ1", "king-c-gillette-beard-trimmer-pro")
       },
       {
         h2: "Faz a barba todos os dias: kit de barbear clássico",
@@ -78,7 +78,7 @@ module.exports = [
           row("oukzon-kit-barba-10-em-1", "Oukzon 10 em 1", "Champô e condicionador (60 ml cada), óleo, bálsamo", "Escova, pente, tesoura, pente modelador, saco", "Barba comprida; quer condicionador") +
           row("viking-revolution-beard-grooming-kit", "Viking Revolution Beard Grooming Kit", "Óleo, bálsamo", "Escova, pente, tesoura", "Primeiro kit, com ferramentas") +
           row("cusmay-kit-barba-11-em-1", "CUSMAY 11 em 1", "Champô, óleos, bálsamo", "Escova, pente de madeira, tesoura, navalha, bolsa", "Quem não tem nada e quer tudo numa caixa") +
-          row("king-c-gillette-beard-trimmer-kit", "King C. Gillette Beard Trimmer Kit", "—", "Aparador sem fios, 3 pentes", "Barba curta") +
+          row("king-c-gillette-beard-trimmer-pro", "King C. Gillette Beard Trimmer Pro", "—", "Aparador sem fios, roda de 40 comprimentos, 4 pentes, cabeça de precisão", "Barba curta") +
           row("king-c-rotina", "King C. Gillette Rotina Clássica", "Creme de barbear, amaciador", "Máquina de segurança, pincel", "Faz a barba todos os dias") +
           "</tbody></table></div>"
       },

@@ -229,7 +229,7 @@ const PICKS = {
       ["oukzon-kit-barba-10-em-1", "Com condicionador", "Champô e condicionador de barba, óleo, bálsamo e ferramentas para dar forma."],
       ["viking-revolution-beard-grooming-kit", "Primeiro kit", "Escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação."],
       ["cusmay-kit-barba-11-em-1", "Tudo numa caixa", "11 peças, de champô e óleos a tesoura, navalha e bolsa de viagem."],
-      ["king-c-gillette-beard-trimmer-kit", "Barba curta", "Aparador sem fios com três pentes para vários comprimentos."],
+      ["king-c-gillette-beard-trimmer-pro", "Barba curta", "Aparador sem fios com roda de 40 comprimentos e pentes de degradê."],
       ["king-c-rotina", "Faz a barba todos os dias", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."]
     ]
   },

@@ -110,7 +110,7 @@ module.exports = [
         h2: "O que ver antes de comprar: pentes, comprimentos, bateria e água",
         html: "<ul class=\"rich-list\">" +
           "<li><strong>Comprimentos e passos.</strong> Mais posições só ajudam se usas mais do que um comprimento. Para uma barba mais curta nas bochechas e mais comprida no queixo, passos de 0,2 a 0,5 mm fazem diferença; para manter tudo igual, 10 ou 20 posições chegam.</li>" +
-          "<li><strong>Pente ajustável ou vários pentes.</strong> Uma roda que move o pente é mais rápida e não se perde. Pentes soltos, como os do " + p("king-c-gillette-beard-trimmer-kit", "King C. Gillette Beard Trimmer Kit") + ", funcionam, mas trocam-se a meio e perdem-se na gaveta.</li>" +
+          "<li><strong>Pente ajustável ou vários pentes.</strong> Uma roda que move o pente, como a do " + p("king-c-gillette-beard-trimmer-pro", "King C. Gillette Beard Trimmer Pro (6 acessórios)") + ", é mais rápida e não se perde. Pentes soltos funcionam, mas trocam-se a meio e perdem-se na gaveta.</li>" +
           "<li><strong>Bloqueio do comprimento.</strong> O Braun BT5525 tem: evita que o pente mude quando o apertas contra a cara.</li>" +
           "<li><strong>Bateria.</strong> As de lítio duram mais por carga e costumam envelhecer melhor do que as Ni-MH. Entre 40 e 60 minutos chega para várias semanas de retoques; 120 minutos é conforto.</li>" +
           "<li><strong>Sem fio, com fio ou os dois.</strong> Quase todos são sem fio. Alguns, como o Cecotec Pro 5 em 1 e o " + p("remington-mb320c", "Remington MB320C") + ", também trabalham ligados à corrente: útil se te esqueces de carregar.</li>" +
