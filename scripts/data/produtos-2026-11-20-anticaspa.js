@@ -6,8 +6,8 @@
 const ART = "champo-anticaspa-homem-qual-escolher";
 module.exports = [
   {
-    slug: "vichy-dercos-anticaspa-oleoso", name: "Vichy Dercos champô anticaspa, cabelo normal a oleoso (390 ml)", brand: "Vichy", asin: "B00WN2BY7G",
-    image: "imagens/produtos/vichy-dercos-anticaspa-oleoso.jpg", alt: "Frasco com doseador do champô Vichy Dercos anticaspa DS para cabelo normal a oleoso, com selénio DS e ácido salicílico",
+    slug: "vichy-dercos-anticaspa-oleoso", name: "Vichy Dercos champô anticaspa, cabelo normal a oleoso (200 ml)", brand: "Vichy", asin: "B00VTQXARE",
+    image: "imagens/produtos/vichy-dercos-anticaspa-oleoso.jpg", alt: "Frasco do champô Vichy Dercos anticaspa DS para cabelo normal a oleoso, com selénio DS e ácido salicílico",
     bestFor: "Caspa persistente, cabelo oleoso",
     summary: "Indicado para quem tem caspa que não larga, cabelo normal a oleoso e comichão.",
     useCase: "Usa-se como champô habitual durante 4 semanas, massajando o couro cabeludo. Segundo a Vichy, previne que a caspa volte até 6 semanas depois.",

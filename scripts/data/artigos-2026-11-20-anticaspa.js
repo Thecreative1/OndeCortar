@@ -8,7 +8,7 @@
 // caspa" (de vez, no couro cabeludo, de forma natural), "vichy dercos anticaspa ds", "head and shoulders continente",
 // "como saber se é caspa ou dermatite seborreica", "shampoo caspa e queda de cabelo". Ignorados: Natura, Bio Extratus,
 // Pague Menos (Brasil). Já existe caspa-na-barba-o-que-fazer (barba): não se mexe, este liga a ele.
-// Factos só das fichas na Amazon.es (20/11): Vichy Dercos anticaspa DS cabelo oleoso B00WN2BY7G e sensível/seco
+// Factos só das fichas na Amazon.es (20/11): Vichy Dercos anticaspa DS cabelo oleoso B00VTQXARE e sensível/seco
 // B01BPHAD1W (dupla ação contra a caspa persistente e o seu reaparecimento; alivia a comichão; previne o reaparecimento
 // até 6 semanas depois; usar 4 semanas como champô habitual; homem e mulher; rótulo: Selenium DS e Salicylic Acid;
 // ácido salicílico na lista de ingredientes); H&S Classic B0CRHL62XJ (uso diário; até 100% de proteção contra a caspa
@@ -80,7 +80,7 @@ module.exports = [
           ]) +
           "<h3>A nossa escolha: Vichy Dercos anticaspa</h3>" +
           "<p>O " + p(VO, "Vichy Dercos anticaspa") + " é o mais comprado quando se procura champô anticaspa para homem na Amazon.es, e o Dercos aparece muito nas pesquisas em Portugal. Segundo a Vichy, tem dupla ação contra a caspa persistente e o seu reaparecimento, alivia a comichão e previne que a caspa volte até 6 semanas depois do tratamento. Usa-se como champô habitual durante 4 semanas. A versão mais vendida é para cabelo normal a oleoso.</p>" +
-          cta("B00WN2BY7G", VO) +
+          cta("B00VTQXARE", VO) +
           "<p>Se o teu couro cabeludo é seco ou sensível e repuxa depois de lavar, a mesma fórmula existe em " + p(VS, "versão para cabelo seco") + ".</p>" +
           cta("B01BPHAD1W", VS) +
           "<h3>Para todos os dias: Head & Shoulders Classic</h3>" +
