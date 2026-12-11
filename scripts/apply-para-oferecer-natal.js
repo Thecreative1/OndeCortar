@@ -62,7 +62,7 @@ const PEOPLE = [
   { who: "Para o marido ou o namorado", text: "Se já trata da barba, um aparador que também faça nariz e orelhas; se também apara o corpo, um OneBlade Pro.",
     items: ["philips-mg3930-series-3000", "philips-oneblade-pro-360"], guide: ["../../revista/presentes-para-namorado-ideias/", "Presentes para o namorado"] },
   { who: "Para um rapaz de 18 a 25 anos", text: "O primeiro aparador a sério ou um produto de cabelo para o penteado de todos os dias.",
-    items: ["philips-oneblade-360-qp2724", "american-crew-matte-clay"], guide: ["../../revista/prendas-de-natal-para-homem/", "Prendas de Natal para homem"] },
+    items: ["philips-oneblade-360-qp2724", "american-crew-fiber"], guide: ["../../revista/prendas-de-natal-para-homem/", "Prendas de Natal para homem"] },
   { who: "Para o amigo secreto", text: "Pequeno, útil e que ninguém compra para si. Confirma o preço do dia se há um valor combinado.",
     items: ["proraso-balsamo-barba", "viking-revolution-beard-oil"], guide: ["../../revista/prendas-de-natal-para-homem/#amigo-secreto", "Mais prendas pequenas"] }
 ];

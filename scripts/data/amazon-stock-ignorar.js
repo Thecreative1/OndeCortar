@@ -9,6 +9,5 @@ module.exports = {
   "la-roche-posay-anthelios-oil-control": "'Agotado temporalmente' (oscila desde 19/11); protetor solar procura-se no verão — rever em março de 2027; alternativa vendida pela Amazon: B0GNMZVJXR, Oil Control Fluid sem perfume (2026-12-02)",
   "nivea-men-pack-hyaluron": "compra-se pela Amazon, mas com 'Envío en 2 a 5 semanas' (API, 2026-12-09): já não chega antes do Natal — rever a 2026-12-16",
   "old-spice-captain-after-shave": "a API dá AVAILABLE_DATE (4/12), mas a 2026-12-05 a página vendia-o pela Amazon, com botão de compra — rever a 2026-12-12",
-  "philips-oneblade-intimate-qp1924": "a API dá AVAILABLE_DATE (4/12), mas a 2026-12-05 a página estava em stock com botão de compra (vendedor terceiro Vectora, como desde o início) — rever a 2026-12-12",
-  "american-crew-matte-clay": "'Envío en 1 a 2 meses' na API (2026-12-08/09); a Amazon.es está bloqueada nos browsers e não deu para procurar substituto — rever a 2026-12-16"
+  "philips-oneblade-intimate-qp1924": "a API dá AVAILABLE_DATE (4/12), mas a 2026-12-05 a página estava em stock com botão de compra (vendedor terceiro Vectora, como desde o início) — rever a 2026-12-12"
 };

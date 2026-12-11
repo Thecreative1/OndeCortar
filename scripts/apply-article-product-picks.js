@@ -393,7 +393,7 @@ const PICKS = {
   "pomada-cera-ou-gel-cabelo-homem": {
     title: "Um produto para cada corte",
     items: [
-      ["american-crew-matte-clay", "Efeito seco", "Argila mate de fixação média a alta, para cabelo curto com textura."],
+      ["got2b-beach-matt", "Efeito seco", "Pasta mate de fixação média, para um ar despenteado."],
       ["uppercut-deluxe-matt-pomade", "Pomada mate", "À base de água, sai à primeira lavagem; fixação média sem brilho."],
       ["american-crew-pomade", "Com brilho", "Fixação média e brilho alto, para risca ou penteado para trás."],
       ["american-crew-fiber", "Cabelo grosso", "Fixação forte com pouco brilho, para cabelo que desfaz o penteado."],
