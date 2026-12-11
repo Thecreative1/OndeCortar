@@ -241,7 +241,7 @@ const PICKS = {
       ["remington-mb320c", "Barba ou bigode", "Lâminas de cerâmica sem óleo e janela que mostra o comprimento."],
       ["panasonic-er-gn30", "Prenda pequena", "Aparador de nariz e orelhas com lâmina de fio duplo, lavável."],
       ["king-c-rotina", "Faz a barba à lâmina", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
-      ["nivea-men-pack-hyaluron", "Pai que tem tudo", "Creme de dia FPS 15, contorno de olhos e after shave numa caixa."]
+      ["loreal-men-expert-power-age-rotina", "Pai que tem tudo", "Sérum e creme anti-idade com ácido hialurónico numa necessaire."]
     ]
   },
   "prendas-de-natal-para-homem": {
