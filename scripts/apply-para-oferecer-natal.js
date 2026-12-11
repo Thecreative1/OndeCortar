@@ -46,8 +46,8 @@ const SEASON = {
 
 // Destaques: múltiplo de 4 (grelha de 4 colunas)
 const TOP = [
-  ["cusmay-kit-barba-11-em-1", "Kit de barba mais completo", "11 peças numa caixa de oferta: champô, óleos, bálsamo e ferramentas"],
-  ["oukzon-kit-barba-10-em-1", "Kit com condicionador", "Lavagem, condicionador, óleo e bálsamo com escova, pentes e tesoura"],
+  ["oukzon-kit-barba-10-em-1", "Kit de barba completo", "Champô, condicionador, óleo e bálsamo com escova, pentes e tesoura"],
+  ["viking-escova-kit", "Para pentear a barba", "Escova, pente e tesoura de barba num só conjunto"],
   ["king-c-rotina", "Barbear clássico", "Máquina de segurança, pincel, creme e amaciador num só conjunto"],
   ["philips-mg3930-series-3000", "Para quem já tem barba", "7 acessórios para barba, cabelo, nariz e orelhas"],
   ["philips-oneblade-360-qp2724", "Barba de poucos dias", "Apara, contorna e rapa com a mesma lâmina; usa-se no duche"],
@@ -125,7 +125,7 @@ function buildTop() {
       "<p>" + esc(SEASON.lede) + "</p>" +
       '<div class="hero-actions"><a class="btn btn-primary" href="#por-pessoa">Escolher por pessoa</a><a class="btn btn-soft" href="#top-escolhas">Ver as mais fáceis de acertar</a></div></div>' +
       '<div class="hero-side"><div class="shop-mini-grid">' +
-        heroMini("cusmay-kit-barba-11-em-1", "Para quem tem barba e ainda não tem rotina: tudo numa caixa de oferta.") +
+        heroMini("oukzon-kit-barba-10-em-1", "Para quem tem barba e ainda não tem rotina: lavagem, óleo, bálsamo e ferramentas num só kit.") +
         heroMini("loreal-men-expert-power-age-rotina", "Para quem começa a cuidar da pele: sérum e creme numa necessaire.") +
       '</div><div class="store-note"><strong>' + esc(SEASON.noteTitle) + "</strong><p>" + esc(SEASON.noteText) + "</p></div></div>" +
     "</div></div></section>" +
@@ -162,7 +162,7 @@ swap(/<title>[^<]*<\/title>/, "<title>" + esc(TITLE) + "</title>", "title");
 swap(/<meta name="description" content="[^"]*" \/>/, '<meta name="description" content="' + esc(DESCRIPTION) + '" />', "description");
 swap(/<meta property="og:title" content="[^"]*" \/>/, '<meta property="og:title" content="' + esc(TITLE) + '" />', "og:title");
 swap(/<meta property="og:description" content="[^"]*" \/>/, '<meta property="og:description" content="' + esc(DESCRIPTION) + '" />', "og:description");
-swap(/<meta property="og:image" content="[^"]*" \/>/, '<meta property="og:image" content="https://ondecortar.pt/' + product("cusmay-kit-barba-11-em-1").image + '" />', "og:image");
+swap(/<meta property="og:image" content="[^"]*" \/>/, '<meta property="og:image" content="https://ondecortar.pt/' + product("oukzon-kit-barba-10-em-1").image + '" />', "og:image");
 
 const ld = (o) => '<script type="application/ld+json" data-ondecortar-ld="true">' + JSON.stringify(o) + "</script>";
 swap(/<script type="application\/ld\+json" data-ondecortar-ld="true">\{"@context":"https:\/\/schema\.org","@type":"CollectionPage"[^<]*<\/script>/,

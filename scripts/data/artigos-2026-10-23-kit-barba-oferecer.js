@@ -59,7 +59,7 @@ module.exports = [
       },
       {
         h2: "Quer o kit completo, com ferramentas para dar forma",
-        html: "<p>Para quem está a começar e não tem nada, um kit com ferramentas evita comprar peça a peça.</p><ul class=\"rich-list\"><li>O " + p("viking-revolution-beard-grooming-kit", "Viking Revolution Beard Grooming Kit") + " junta escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação. Quem já tem rotina montada pode repetir peças.</li><li>O " + p("cusmay-kit-barba-11-em-1", "Kit de Barba CUSMAY 11 em 1") + " é o que traz mais peças: champô, óleos, bálsamo, escova, pente de madeira, tesoura, navalha e bolsa de viagem, numa caixa de oferta. É uma marca menos conhecida, e há peças (como o rolo) que nem toda a gente vai usar.</li></ul><p>Entre os dois: o Viking é mais focado, o Cusmay mais completo no papel.</p>" + amz("B07B53Q3BX", "viking-revolution-beard-grooming-kit")
+        html: "<p>Para quem está a começar e não tem nada, um kit com ferramentas evita comprar peça a peça.</p><ul class=\"rich-list\"><li>O " + p("viking-revolution-beard-grooming-kit", "Viking Revolution Beard Grooming Kit") + " junta escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação. Quem já tem rotina montada pode repetir peças.</li><li>O " + p("viking-escova-kit", "Viking Revolution Kit de Escova e Pente") + " traz só as ferramentas: escova, pente e tesoura. Acerta em quem já tem óleo ou bálsamo; sozinho, não trata a barba.</li></ul><p>Entre os dois: o Grooming Kit para quem não tem nada, o de escova e pente para quem já usa óleo ou bálsamo.</p>" + amz("B07B53Q3BX", "viking-revolution-beard-grooming-kit")
       },
       {
         h2: "Barba curta ou de poucos dias: kit com aparador",
@@ -77,7 +77,7 @@ module.exports = [
           row("viking-sandalwood", "Viking Revolution Sandalwood", "Champô, condicionador, óleo, bálsamo", "Pente", "Barba comprida, sem rotina") +
           row("oukzon-kit-barba-10-em-1", "Oukzon 10 em 1", "Champô e condicionador (60 ml cada), óleo, bálsamo", "Escova, pente, tesoura, pente modelador, saco", "Barba comprida; quer condicionador") +
           row("viking-revolution-beard-grooming-kit", "Viking Revolution Beard Grooming Kit", "Óleo, bálsamo", "Escova, pente, tesoura", "Primeiro kit, com ferramentas") +
-          row("cusmay-kit-barba-11-em-1", "CUSMAY 11 em 1", "Champô, óleos, bálsamo", "Escova, pente de madeira, tesoura, navalha, bolsa", "Quem não tem nada e quer tudo numa caixa") +
+          row("viking-escova-kit", "Viking Revolution Kit de Escova e Pente", "—", "Escova, pente, tesoura", "Quem já tem óleo ou bálsamo") +
           row("king-c-gillette-beard-trimmer-pro", "King C. Gillette Beard Trimmer Pro", "—", "Aparador sem fios, roda de 40 comprimentos, 4 pentes, cabeça de precisão", "Barba curta") +
           row("king-c-rotina", "King C. Gillette Rotina Clássica", "Creme de barbear, amaciador", "Máquina de segurança, pincel", "Faz a barba todos os dias") +
           "</tbody></table></div>"

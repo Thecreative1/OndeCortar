@@ -228,7 +228,7 @@ const PICKS = {
       ["viking-sandalwood", "Barba comprida", "Champô, condicionador, óleo, bálsamo e pente, com aroma a sândalo."],
       ["oukzon-kit-barba-10-em-1", "Com condicionador", "Champô e condicionador de barba, óleo, bálsamo e ferramentas para dar forma."],
       ["viking-revolution-beard-grooming-kit", "Primeiro kit", "Escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação."],
-      ["cusmay-kit-barba-11-em-1", "Tudo numa caixa", "11 peças, de champô e óleos a tesoura, navalha e bolsa de viagem."],
+      ["viking-escova-kit", "Só as ferramentas", "Escova, pente e tesoura, para quem já tem óleo ou bálsamo."],
       ["king-c-gillette-beard-trimmer-pro", "Barba curta", "Aparador sem fios com roda de 40 comprimentos e pentes de degradê."],
       ["king-c-rotina", "Faz a barba todos os dias", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."]
     ]
@@ -250,7 +250,7 @@ const PICKS = {
       ["braun-series5-51-b1000s", "Para o pai", "Máquina de barbear de lâminas de rede, 3 lâminas flexíveis e AutoSense."],
       ["philips-mg3930-series-3000", "Marido ou namorado", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["philips-oneblade-360-qp2724", "18 a 25 anos", "Apara, contorna e rapa com a mesma lâmina; pentes de 1, 3 e 5 mm."],
-      ["cusmay-kit-barba-11-em-1", "Barba sem rotina", "Kit 11 em 1 numa caixa de oferta, com óleos, bálsamo e ferramentas."],
+      ["oukzon-kit-barba-10-em-1", "Barba sem rotina", "Kit 10 em 1 com champô, condicionador, óleo, bálsamo e ferramentas."],
       ["king-c-rotina", "Original", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
       ["proraso-balsamo-barba", "Amigo secreto", "Bálsamo de barba de uma marca italiana de barbearia desde 1948."]
     ]
@@ -508,7 +508,7 @@ const STICKY = {
     after: "produtos-recomendados"
   },
   "prendas-de-natal-para-homem": {
-    product: "cusmay-kit-barba-11-em-1",
+    product: "loreal-men-expert-power-age-rotina",
     label: "A prenda mais fácil",
     after: "produtos-recomendados"
   },
