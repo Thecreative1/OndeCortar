@@ -18,7 +18,7 @@ module.exports = [
     published: "2025-12-04",
     title: "Melhor kit de barba para oferecer: qual escolher para cada homem",
     h1: "Melhor kit de barba para oferecer",
-    description: "Que kit de barba oferecer: escolhe pela barba de quem recebe, vê o que traz cada caixa (Viking, King C. Gillette, Cusmay, Oukzon) e o que evitar.",
+    description: "Que kit de barba oferecer: escolhe pela barba de quem recebe, vê o que traz cada caixa (Viking, King C. Gillette, Oukzon) e o que evitar.",
     schemaDescription: "Como escolher um kit de barba para oferecer pela barba de quem recebe, com o que vem em cada caixa e o que confirmar antes de comprar.",
     image: "imagens/revista/produtos-barba-tabuleiro.jpg",
     imageAlt: "Produtos de barba arrumados num tabuleiro de madeira",
