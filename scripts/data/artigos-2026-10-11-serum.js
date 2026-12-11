@@ -62,7 +62,7 @@ module.exports = [
       },
       {
         h2: "Manchas e pele baça: vitamina C",
-        html: "<p>A vitamina C usa-se para manchas do sol, marcas de borbulhas e pele sem brilho. Faz mais sentido de manhã, por baixo do protetor solar: sem ele, as manchas voltam.</p><p>O mais vendido é o " + P("garnier-vitamina-c-serum", "Garnier Vitamina C Sérum Antimanchas") + ", que junta um derivado de vitamina C com niacinamida e ácido salicílico. Se preferes uma marca de homem, o " + P("loreal-men-expert-serum-vitamina-c", "L'Oréal Men Expert Hydra Energetic Sérum Vitamina C") + " tem vitamina C pura a 10% e é pensado para pele baça e com ar cansado, segundo a marca.</p>"
+        html: "<p>A vitamina C usa-se para manchas do sol, marcas de borbulhas e pele sem brilho. Faz mais sentido de manhã, por baixo do protetor solar: sem ele, as manchas voltam.</p><p>O mais vendido é o " + P("garnier-vitamina-c-serum", "Garnier Vitamina C Sérum Antimanchas") + ", que junta um derivado de vitamina C com niacinamida e ácido salicílico.</p>"
       },
       {
         h2: "Rugas: retinol (só à noite)",

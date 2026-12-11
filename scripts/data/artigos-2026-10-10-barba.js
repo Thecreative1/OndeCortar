@@ -40,8 +40,8 @@ module.exports = [
     sideCard: {
       eyebrow: "Loja",
       title: "Para a barba grisalha",
-      text: "Aparador com muitos comprimentos, bálsamo e escova: o essencial para uma barba grisalha arrumada.",
-      actions: [["../../produto/braun-bt5525-series-5/", "Ver aparador"], ["../../loja/oleos-e-balms/", "Óleos e bálsamos"]]
+      text: "Aparador com vários comprimentos, bálsamo e escova: o essencial para uma barba grisalha arrumada.",
+      actions: [["../../produto/philips-mg3930-series-3000/", "Ver aparador"], ["../../loja/oleos-e-balms/", "Óleos e bálsamos"]]
     },
     sections: [
       {
@@ -51,7 +51,7 @@ module.exports = [
       {
         id: "a-teu-favor",
         h2: "Como usar a barba grisalha a teu favor",
-        html: "<ul class=\"rich-list\"><li><strong>Comprimento curto a médio.</strong> Uma barba grisalha comprida e cheia pode pesar; curta, fica limpa e intencional.</li><li><strong>Linhas definidas.</strong> Pescoço, bochechas e bigode bem marcados fazem mais pela imagem do que a cor. Está tudo em <a href=\"../../revista/como-aparar-a-barba-em-casa/\">como aparar a barba em casa</a>.</li><li><strong>Deixa o degradê natural.</strong> Se o grisalho está no queixo e o resto ainda é escuro, esse contraste resulta — não precisas de o esconder.</li><li><strong>O cabelo a condizer.</strong> Um corte limpo, com o grisalho curto e arrumado, liga tudo. Vê <a href=\"../../revista/cortes-de-cabelo-masculino-qual-combina-comigo/\">que corte combina contigo</a>.</li></ul><p>Um aparador com muitos comprimentos facilita encontrar a altura certa: o <a href=\"../../produto/braun-bt5525-series-5/\">Braun BT5525</a> tem 40 comprimentos em intervalos de 0,5 mm, com bloqueio.</p>" + amz("B0DQWPZVY3", "braun-bt5525-series-5")
+        html: "<ul class=\"rich-list\"><li><strong>Comprimento curto a médio.</strong> Uma barba grisalha comprida e cheia pode pesar; curta, fica limpa e intencional.</li><li><strong>Linhas definidas.</strong> Pescoço, bochechas e bigode bem marcados fazem mais pela imagem do que a cor. Está tudo em <a href=\"../../revista/como-aparar-a-barba-em-casa/\">como aparar a barba em casa</a>.</li><li><strong>Deixa o degradê natural.</strong> Se o grisalho está no queixo e o resto ainda é escuro, esse contraste resulta — não precisas de o esconder.</li><li><strong>O cabelo a condizer.</strong> Um corte limpo, com o grisalho curto e arrumado, liga tudo. Vê <a href=\"../../revista/cortes-de-cabelo-masculino-qual-combina-comigo/\">que corte combina contigo</a>.</li></ul><p>Um aparador com vários comprimentos facilita encontrar a altura certa: o <a href=\"../../produto/philips-mg3930-series-3000/\">Philips MG3930</a> tem 10, de 0,5 a 16 mm.</p>" + amz("B0DQWPZVY3", "philips-mg3930-series-3000")
       },
       {
         h2: "Cuidados: macia e sem tom amarelado",
@@ -74,7 +74,7 @@ module.exports = [
     finalCta: {
       h2: "Grisalha, mas por escolha",
       text: "Curta, com linhas limpas e bem hidratada: é isso que separa charme de desleixo.",
-      actions: [["../../produto/braun-bt5525-series-5/", "Ver aparador"], ["../../loja/oleos-e-balms/", "Óleos e bálsamos"]]
+      actions: [["../../produto/philips-mg3930-series-3000/", "Ver aparador"], ["../../loja/oleos-e-balms/", "Óleos e bálsamos"]]
     }
   },
   {

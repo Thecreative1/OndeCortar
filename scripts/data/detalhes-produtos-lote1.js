@@ -300,7 +300,7 @@ module.exports = [
     description: "Garnier Sérum Antimanchas com vitamina C, niacinamida e ácido salicílico: para que serve, como usar, de manhã ou à noite e porque pede protetor solar.",
     porque: [
       "Está entre os produtos mais bem colocados no ranking de Beleza da Amazon.es (n.º 28 a 11 de outubro de 2026) e é fácil de começar: textura leve, absorve depressa e serve todos os tipos de pele, segundo a Garnier.",
-      "Junta um derivado de vitamina C, niacinamida e ácido salicílico para manchas e pele baça, e é vegano. Se preferes uma marca de homem com vitamina C pura a 10%, vê o {{loreal-men-expert-serum-vitamina-c|sérum L'Oréal Men Expert Hydra Energetic}}."
+      "Junta um derivado de vitamina C, niacinamida e ácido salicílico para manchas e pele baça, e é vegano."
     ],
     paraQuem: "Para quem tem manchas do sol ou marcas de borbulhas e quer uma pele com tom mais uniforme.",
     ficha: [
@@ -376,7 +376,7 @@ module.exports = [
       ["Tipo de pele", "Normal, segundo a ficha"]
     ],
     fonte: FONTE,
-    versao: "Hydra Energetic é uma linha inteira (gel de limpeza, {{loreal-men-expert-serum-vitamina-c|sérum de vitamina C}}, {{loreal-men-expert-roll-on-olhos|roll-on de olhos}}). Este é o creme hidratante anti-fadiga de 50 ml.",
+    versao: "Hydra Energetic é uma linha inteira (gel de limpeza, sérum de vitamina C, {{loreal-men-expert-roll-on-olhos|roll-on de olhos}}). Este é o creme hidratante anti-fadiga de 50 ml.",
     comoUsar: [
       "Aplica na pele limpa do rosto, de manhã e à noite.",
       "Depois da barba, espera que a pele seque e aplica uma camada fina.",

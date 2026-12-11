@@ -76,7 +76,7 @@ module.exports = [
       },
       {
         h2: "Careca com barba: o que resulta",
-        html: "<p>A barba é o que dá estrutura a um rosto com a cabeça rapada. Em geral, resulta melhor <strong>curta a média e bem delineada</strong>: linhas limpas no pescoço e nas bochechas, e um comprimento que não compita com a cabeça. Uma barba muito comprida e descuidada desequilibra; uma barba de três dias com a cabeça lisa cria contraste.</p><p>Para a manter, um aparador com muitos comprimentos, como o <a href=\"../../produto/braun-bt5525-series-5/\">Braun BT5525</a>, e o método em <a href=\"../../revista/como-aparar-a-barba-em-casa/\">como aparar a barba em casa</a>. Para a forma certa para o teu rosto, um barbeiro vê em minutos — encontra um no <a href=\"../../#explorar\">mapa do OndeCortar</a>.</p>"
+        html: "<p>A barba é o que dá estrutura a um rosto com a cabeça rapada. Em geral, resulta melhor <strong>curta a média e bem delineada</strong>: linhas limpas no pescoço e nas bochechas, e um comprimento que não compita com a cabeça. Uma barba muito comprida e descuidada desequilibra; uma barba de três dias com a cabeça lisa cria contraste.</p><p>Para a manter, um aparador com vários comprimentos, como o <a href=\"../../produto/philips-mg3930-series-3000/\">Philips MG3930</a>, e o método em <a href=\"../../revista/como-aparar-a-barba-em-casa/\">como aparar a barba em casa</a>. Para a forma certa para o teu rosto, um barbeiro vê em minutos — encontra um no <a href=\"../../#explorar\">mapa do OndeCortar</a>.</p>"
       }
     ],
     faq: [

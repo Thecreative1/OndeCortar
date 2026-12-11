@@ -106,7 +106,7 @@ const PICKS = {
     items: [
       ["philips-bt5765-series-5000", "Melhor no geral", "40 comprimentos em passos de 0,2 mm e pentes de 0,4 a 20 mm."],
       ["philips-bt7670-series-7000", "Contornos definidos", "O mesmo que o 5000, com cabeça larga em T e aparador de precisão."],
-      ["braun-bt5525-series-5", "Mais bateria", "Até 120 minutos sem fio e bloqueio do comprimento."],
+      ["philips-mg7931-series-7000", "Mais bateria", "Até 120 minutos sem fio e 16 acessórios, com pente de precisão de 1 a 3 mm."],
       ["philips-bt3619-series-3000", "Para começar", "20 comprimentos de 0,5 a 10 mm e lâminas que não precisam de óleo."],
       ["philips-mg3930-series-3000", "Barba e cabelo", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["braun-aio7545-series-7", "Tudo em um completo", "12 em 1, cabeça de precisão e até 120 minutos de bateria."],
@@ -143,7 +143,7 @@ const PICKS = {
     title: "O que usar para aparar a barba",
     items: [
       ["philips-bt3619-series-3000", "Para começar", "20 posições de comprimento para acertar a barba aos poucos."],
-      ["braun-bt5525-series-5", "Mais afinação", "40 comprimentos em intervalos de 0,5 mm, com bloqueio."],
+      ["philips-mg3930-series-3000", "Barba e cabelo", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["philips-oneblade-360-qp2724", "Contornos", "Lâmina 360 que acompanha o contorno do rosto no pescoço e no bigode."],
       ["viking-revolution-beard-oil", "Acabamento", "Óleo com argão e jojoba para o passo final."]
     ]
@@ -168,7 +168,7 @@ const PICKS = {
   "barba-falhada-o-que-fazer": {
     title: "Para aparar sem mostrar as falhas",
     items: [
-      ["braun-bt5525-series-5", "Muitos comprimentos", "40 comprimentos em intervalos de 0,5 mm para encontrar a altura certa."],
+      ["philips-mg3930-series-3000", "Vários comprimentos", "10 comprimentos, de 0,5 a 16 mm, para encontrar a altura certa."],
       ["philips-bt3619-series-3000", "Mais simples", "20 posições de comprimento para manter a barba alinhada."],
       ["viking-revolution-beard-oil", "Óleo", "Para a secura das primeiras semanas. Não faz crescer barba."]
     ]
@@ -248,7 +248,7 @@ const PICKS = {
     title: "As prendas por pessoa",
     items: [
       ["braun-series5-51-b1000s", "Para o pai", "Máquina de barbear de lâminas de rede, 3 lâminas flexíveis e AutoSense."],
-      ["braun-bt5525-series-5", "Marido ou namorado", "40 comprimentos em intervalos de 0,5 mm com bloqueio, 100% à prova de água."],
+      ["philips-mg3930-series-3000", "Marido ou namorado", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["philips-oneblade-360-qp2724", "18 a 25 anos", "Apara, contorna e rapa com a mesma lâmina; pentes de 1, 3 e 5 mm."],
       ["cusmay-kit-barba-11-em-1", "Barba sem rotina", "Kit 11 em 1 numa caixa de oferta, com óleos, bálsamo e ferramentas."],
       ["king-c-rotina", "Original", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
@@ -259,7 +259,7 @@ const PICKS = {
     title: "Os presentes por perfil",
     items: [
       ["viking-revolution-beard-grooming-kit", "Barba sem rotina", "Escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação."],
-      ["braun-bt5525-series-5", "Barba já tratada", "40 comprimentos em intervalos de 0,5 mm com bloqueio, 100% à prova de água."],
+      ["philips-mg3930-series-3000", "Barba já tratada", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["philips-hc5630-series-5000", "Corta o cabelo em casa", "28 comprimentos numa roda, lâminas autoafiáveis e 90 minutos sem fio."],
       ["king-c-rotina", "Gosta de rituais", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
       ["braun-aio7545-series-7", "Prático", "12 em 1 para barba, cabelo, orelhas, nariz e corpo."],
@@ -272,7 +272,7 @@ const PICKS = {
       ["philips-hs7980-head-shaver", "A nossa escolha", "Cabeça flexível a 360°, 36 lâminas ComfortCut e até 90 minutos de bateria."],
       ["skull-shaver-pitbull-sx5", "Pega na palma da mão", "Shaver de cabeça e rosto, resistente à água (IPX6)."],
       ["philips-hc5630-series-5000", "Para cabeça com sombra", "Máquina que desce aos 0,5 mm, com 90 minutos sem fio."],
-      ["braun-bt5525-series-5", "Para a barba", "40 comprimentos em intervalos de 0,5 mm, para a barba a condizer."]
+      ["philips-mg3930-series-3000", "Para a barba", "10 comprimentos, de 0,5 a 16 mm, para a barba a condizer."]
     ]
   },
   "melhor-maquina-de-barbear-eletrica-qual-escolher": {
@@ -311,7 +311,7 @@ const PICKS = {
     title: "Para cortar sem encravar",
     items: [
       ["philips-bodygroom-bg3480", "Corpo e virilha", "Pentes de 2 e 3 mm e proteção da pele, também para zonas íntimas."],
-      ["braun-bt5525-series-5", "Barba aparada", "40 comprimentos em intervalos de 0,5 mm, para deixar um ou dois milímetros."],
+      ["philips-mg3930-series-3000", "Barba aparada", "10 comprimentos desde 0,5 mm, para não cortar rente à pele."],
       ["philips-oneblade-360-qp2724", "Barba de poucos dias", "Apara com pente curto e faz contornos sem rapar rente."],
       ["proraso-pre-barba", "Se rapas", "Pré-barba para pele sensível: amolece os pelos antes da lâmina."]
     ]
@@ -328,7 +328,7 @@ const PICKS = {
   "barba-grisalha-assumir-ou-pintar": {
     title: "Para a barba grisalha",
     items: [
-      ["braun-bt5525-series-5", "Aparar curta", "40 comprimentos em intervalos de 0,5 mm, com bloqueio."],
+      ["philips-mg3930-series-3000", "Aparar curta", "10 comprimentos, de 0,5 a 16 mm."],
       ["proraso-balsamo-barba", "Amaciar", "Amacia e condiciona a barba, de uma marca de barbearia desde 1948."],
       ["zilberhaar-escova", "Escovar", "Cerdas de javali que distribuem o óleo ou o bálsamo por igual."],
       ["viking-revolution-beard-oil", "Hidratar", "Óleo com argão e jojoba para reduzir o aspeto seco e áspero."]
@@ -340,7 +340,7 @@ const PICKS = {
       ["proraso-pre-barba", "Lâmina", "Pré-barba para pele sensível: amolece os pelos antes da lâmina."],
       ["proraso-creme", "Creme", "Boa cobertura e deslize para navalha ou máquina de segurança."],
       ["philips-s5465-series-5000", "Máquina", "Rotativa 100% à prova de água: a seco antes do banho ou no duche."],
-      ["braun-bt5525-series-5", "Aparador", "40 comprimentos, para aparar a barba seca e penteada."]
+      ["philips-mg3930-series-3000", "Aparador", "10 comprimentos, para aparar a barba seca e penteada."]
     ]
   },
   "after-shave-para-que-serve": {
@@ -387,7 +387,6 @@ const PICKS = {
       ["the-ordinary-hyaluronic-acid-b5", "A nossa escolha", "Ácido hialurónico com ceramidas: hidrata e quase não irrita."],
       ["neutrogena-hydro-boost-niacinamida", "Poros e brilho", "10% de niacinamida com ácido hialurónico, sem perfume."],
       ["garnier-vitamina-c-serum", "Manchas", "Vitamina C, niacinamida e ácido salicílico; de manhã, com FPS."],
-      ["loreal-men-expert-serum-vitamina-c", "Vitamina C de homem", "Vitamina C pura a 10% para pele baça."],
       ["the-ordinary-granactive-retinoid", "Rugas, à noite", "Retinoide a 2% em emulsão, para começar devagar."]
     ]
   },
@@ -474,7 +473,7 @@ const STICKY = {
     after: "produtos-recomendados"
   },
   "barba-grisalha-assumir-ou-pintar": {
-    product: "braun-bt5525-series-5",
+    product: "philips-mg3930-series-3000",
     label: "Para aparar curta",
     after: "produtos-recomendados"
   },
