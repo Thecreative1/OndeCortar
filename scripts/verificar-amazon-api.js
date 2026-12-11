@@ -19,6 +19,9 @@
  *   node scripts/verificar-amazon-api.js            relatório; sai com código 1 se houver problemas novos
  *   node scripts/verificar-amazon-api.js --bruto    guarda também a resposta bruta da API (para depurar)
  *   node scripts/verificar-amazon-api.js --asin B0XXXXXXX[,B0YYYYYYY]   só esses ASINs
+ *   node scripts/verificar-amazon-api.js --ficha B0XXXXXXX[,B0YYYYYYY]  ficha (título, características, foto, stock,
+ *        vendedor) de produtos que ainda não estão na loja; no GitHub: workflow "Amazon stock", campo "fichas".
+ *        Também aceita pesquisas: --ficha "pesquisa:spray sal marina hombre". Nunca mostra preços.
  *
  * Problemas conhecidos e aceites: scripts/data/amazon-stock-ignorar.js (não fazem falhar o job).
  */
@@ -219,7 +222,51 @@ function classify(p) {
   return { nivel: "ok", motivo: "" };
 }
 
+// Fichas de candidatos que ainda não estão no catálogo. Só escreve no log; sem preços.
+async function fichas(lista) {
+  const token = await getToken();
+  const extra = [...RESOURCES, "itemInfo.features", "itemInfo.byLineInfo", "itemInfo.productInfo", "itemInfo.contentInfo", "images.primary.large"];
+  const partes = lista.split(",").map((s) => s.trim()).filter(Boolean);
+  const pesquisas = partes.filter((s) => /^pesquisa:/i.test(s)).map((s) => s.replace(/^pesquisa:/i, "").trim());
+  const asins = partes.filter((s) => /^[A-Z0-9]{10}$/i.test(s)).map((s) => s.toUpperCase());
+  const pedir = async (url, corpo) => {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", "x-marketplace": MARKETPLACE },
+      body: JSON.stringify({ marketplace: MARKETPLACE, partnerTag: PARTNER_TAG, condition: "New", resources: extra, ...corpo })
+    });
+    const text = await res.text();
+    await sleep(DELAY_MS);
+    if (!res.ok) { console.log(`✗ ${res.status}: ${text.slice(0, 400)}`); return {}; }
+    return JSON.parse(text);
+  };
+  const mostrar = (item) => {
+    const s = summarizeItem(item);
+    const info = pick(item, "itemInfo", "ItemInfo") || {};
+    const feats = pick(pick(info, "features", "Features"), "displayValues", "DisplayValues") || [];
+    const foto = pick(pick(pick(pick(item, "images", "Images"), "primary", "Primary"), "large", "Large"), "url", "URL");
+    const marca = pick(pick(pick(info, "byLineInfo", "ByLineInfo"), "brand", "Brand"), "displayValue", "DisplayValue");
+    console.log(`\n### ${pick(item, "asin", "ASIN")} — ${s.titulo}`);
+    console.log(`marca: ${marca || "?"} · ${s.disponibilidade || "sem oferta"}${s.mensagem ? ` (${s.mensagem})` : ""} · vendedor: ${s.vendedor || "?"} · buy box: ${s.buyBox}`);
+    console.log(`foto: ${foto || "?"}`);
+    feats.forEach((t) => console.log(`  - ${t}`));
+    const dados = pick(info, "productInfo", "ProductInfo");
+    if (dados) console.log(`  dados: ${JSON.stringify(dados).slice(0, 600)}`);
+  };
+  for (let i = 0; i < asins.length; i += BATCH) {
+    const json = await pedir(API_URL, { itemIds: asins.slice(i, i + BATCH), itemIdType: "ASIN" });
+    (pick(pick(json, "itemsResult", "ItemsResult"), "items", "Items") || []).forEach(mostrar);
+    (pick(json, "errors", "Errors") || []).forEach((e) => console.log(`✗ ${pick(e, "message", "Message")}`));
+  }
+  for (const q of pesquisas) {
+    console.log(`\n## Pesquisa: ${q}`);
+    const json = await pedir(API_URL.replace("getItems", "searchItems"), { keywords: q, itemCount: 10 });
+    (pick(pick(json, "searchResult", "SearchResult"), "items", "Items") || []).forEach(mostrar);
+  }
+}
+
 async function main() {
+  if (args.includes("--ficha")) return fichas(args[args.indexOf("--ficha") + 1] || "");
   const ignore = loadIgnore();
   let products = loadProducts();
   if (ONLY_ASINS) products = products.filter((p) => p.asin && ONLY_ASINS.has(p.asin));

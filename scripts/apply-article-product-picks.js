@@ -77,6 +77,15 @@ const PICKS = {
       ["gillette-skinguard-sensitive-recargas", "Pele sensível", "2 lâminas com proteção SkinGuard. Cabos ProGlide, ProShield e Fusion."]
     ]
   },
+  "po-texturizante-e-spray-de-sal-cabelo-homem": {
+    title: "Três pós e um spray",
+    items: [
+      ["slick-gorilla-po-texturizante", "A nossa escolha", "Volume na raiz, acabamento mate e fixação flexível, para cortes curtos."],
+      ["got2b-powderful-po-volume", "Para experimentar", "Fixação leve, nível 2 de 6, em 10 g."],
+      ["dr-jackson-antidot-po-texturizante", "Mais fixação", "Cera em pó de fixação forte e flexível, segundo a marca."],
+      ["slick-gorilla-spray-de-sal-marinho", "Ondas e ar de praia", "Para cabelo médio ou ondulado, sozinho ou antes da cera."]
+    ]
+  },
   "tinta-para-barba-como-pintar-a-barba-branca": {
     title: "Para os brancos da barba",
     items: [

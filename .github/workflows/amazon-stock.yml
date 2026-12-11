@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: "30 6 * * *"
   workflow_dispatch:
+    inputs:
+      fichas:
+        description: 'Só fichas de candidatos: ASINs e/ou "pesquisa:texto", separados por vírgulas (vazio = stock da loja)'
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -29,7 +34,13 @@ jobs:
         env:
           AMAZON_CREATORS_ID: ${{ secrets.AMAZON_CREATORS_ID }}
           AMAZON_CREATORS_SECRET: ${{ secrets.AMAZON_CREATORS_SECRET }}
-        run: node scripts/verificar-amazon-api.js
+          FICHAS: ${{ inputs.fichas }}
+        run: |
+          if [ -n "$FICHAS" ]; then
+            node scripts/verificar-amazon-api.js --ficha "$FICHAS"
+          else
+            node scripts/verificar-amazon-api.js
+          fi
 
       - name: Guardar relatório
         if: always()
