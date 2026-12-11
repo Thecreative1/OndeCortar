@@ -91,7 +91,7 @@ const SINGLE_PICKS = {
   },
   "melhor-aparador-de-barba": {
     slug: "philips-bt5765-series-5000",
-    why: "Para quem apara a barba curta a média em casa, é o que junta mais afinação a menos trabalho: 40 comprimentos em passos de 0,2 mm, lâminas que não precisam de óleo e corpo 100% à prova de água. Se queres contornos ao pormenor, o Série 7000 acrescenta a cabeça larga."
+    why: "Para quem apara a barba curta a média em casa, é o que junta mais afinação a menos trabalho: 40 comprimentos em passos de 0,2 mm, lâminas que não precisam de óleo e corpo 100% à prova de água. Se queres contornos ao pormenor, vê o OneBlade Pro 360."
   },
   "melhor-maquina-de-barbear-eletrica-qual-escolher": {
     slug: "philips-s5465-series-5000",

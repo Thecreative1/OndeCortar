@@ -105,7 +105,7 @@ const PICKS = {
     title: "Os 8 melhores aparadores de barba",
     items: [
       ["philips-bt5765-series-5000", "Melhor no geral", "40 comprimentos em passos de 0,2 mm e pentes de 0,4 a 20 mm."],
-      ["philips-bt7670-series-7000", "Contornos definidos", "O mesmo que o 5000, com cabeça larga em T e aparador de precisão."],
+      ["philips-oneblade-pro-360", "Contornos e corpo", "Pente de 20 comprimentos (0,4 a 10 mm), kit corporal e até 120 minutos de bateria."],
       ["philips-mg7931-series-7000", "Mais bateria", "Até 120 minutos sem fio e 16 acessórios, com pente de precisão de 1 a 3 mm."],
       ["philips-bt3619-series-3000", "Para começar", "20 comprimentos de 0,5 a 10 mm e lâminas que não precisam de óleo."],
       ["philips-mg3930-series-3000", "Barba e cabelo", "7 acessórios para barba, cabelo curto, nariz e orelhas."],

@@ -36,7 +36,7 @@ module.exports = [
     heroActions: [["#produtos-recomendados", "Ver os 8 aparadores"], ["#antes-de-comprar", "O que ver antes de comprar"]],
     quick: [
       ["Só aparas a barba, curta a média?", "Um aparador só de barba com muitos comprimentos: o Philips Série 5000 BT5765 (40 posições de 0,2 mm) ou o Braun Series 5 BT5525 (40 comprimentos e até 120 minutos de bateria)."],
-      ["Gostas de contornos bem marcados?", "O Philips Série 7000 BT7670: o mesmo que o 5000, mais uma cabeça larga em T e um aparador de precisão para as linhas."],
+      ["Gostas de contornos bem marcados?", "O Philips OneBlade Pro 360: pente de 20 comprimentos (0,4 a 10 mm) e, sem o pente, a aresta da lâmina desenha as linhas."],
       ["Também cortas o cabelo ou aparas nariz e orelhas?", "Um tudo em um: o Philips Série 3000 MG3930 (7 acessórios) para começar, ou o Braun Series 7 AIO7545 (12 em 1) se queres o mais completo."],
       ["Andas entre barba de poucos dias e cara rapada?", "O Philips OneBlade 360: apara, faz contornos e barbeia com a mesma lâmina."]
     ],
@@ -59,7 +59,7 @@ module.exports = [
         id: "so-barba-ou-tudo-em-um",
         h2: "Só barba ou barba e cabelo (tudo em um)?",
         html: "<p>É a primeira decisão, e muda o modelo. Há dois tipos de aparador:</p><ul class=\"rich-list\">" +
-          "<li><strong>Aparador só de barba</strong> — um aparelho, um pente com muitos comprimentos e, às vezes, uma cabeça para contornos. Faz uma coisa e afina-a ao pormenor. É o caso do " + p("philips-bt5765-series-5000", "Philips Série 5000 BT5765") + ", do " + p("philips-bt7670-series-7000", "Philips Série 7000 BT7670") + " e do " + p("braun-bt5525-series-5", "Braun Series 5 BT5525") + ".</li>" +
+          "<li><strong>Aparador só de barba</strong> — um aparelho, um pente com muitos comprimentos e, às vezes, uma cabeça para contornos. Faz uma coisa e afina-a ao pormenor. É o caso do " + p("philips-bt5765-series-5000", "Philips Série 5000 BT5765") + ", do " + p("philips-bt3619-series-3000", "Philips Série 3000 BT3619") + " e do " + p("braun-bt5525-series-5", "Braun Series 5 BT5525") + ".</li>" +
           "<li><strong>Tudo em um (multifunções)</strong> — o mesmo corpo com várias cabeças e pentes: barba, cabelo curto, nariz, orelhas e, nalguns, corpo. É o tipo mais comprado na Amazon.es, e percebe-se porquê: substitui dois ou três aparelhos. O " + p("philips-mg3930-series-3000", "Philips Série 3000 MG3930") + " traz 7 acessórios; o " + p("braun-aio7545-series-7", "Braun Series 7 AIO7545") + " vai aos 12.</li></ul>" +
           "<p>A regra simples: <strong>se só tratas da barba, o aparador de barba afina melhor</strong> (mais comprimentos, passos mais pequenos). <strong>Se também cortas o cabelo curto ou aparas nariz e orelhas, o tudo em um compensa.</strong> O que nenhum dos dois faz bem é cortar cabelo comprido: os pentes dos tudo em um ficam pelos 16 a 21 mm. Para isso, vê as " + r("melhores-maquinas-para-cortar-cabelo-em-casa", "melhores máquinas para cortar cabelo em casa") + ".</p>" +
           "<p>Comparámos os dois tipos em mais detalhe em " + r("aparador-multifuncoes-ou-maquina-profissional-qual-compensa-mais", "aparador multifunções ou máquina profissional") + ".</p>"
@@ -69,9 +69,9 @@ module.exports = [
         h2: "Aparador só de barba: os três que valem a pena",
         html: "<ul class=\"rich-list\">" +
           "<li>O " + p("philips-bt5765-series-5000", "Philips Série 5000 BT5765") + " é o ponto de equilíbrio: uma roda com 40 posições em intervalos de 0,2 mm, pentes de 0,4 a 20 mm, um sensor que aumenta a potência em barbas densas e um sistema que recolhe boa parte dos pelos cortados. As lâminas não precisam de óleo e o corpo é 100% à prova de água.</li>" +
-          "<li>O " + p("philips-bt7670-series-7000", "Philips Série 7000 BT7670") + " é o mesmo aparador com duas peças a mais: uma <strong>cabeça larga em T</strong> e um <strong>aparador de precisão de encaixe</strong>, para quem gosta de linhas bem marcadas no pescoço e nas bochechas. Se não fazes contornos ao pormenor, o 5000 chega.</li>" +
+          "<li>O " + p("philips-bt3619-series-3000", "Philips Série 3000 BT3619") + " é o mais simples: 20 comprimentos de 0,5 a 10 mm, lâminas que não precisam de óleo e corpo 100% à prova de água. Se usas sempre a barba curta, chega.</li>" +
           "<li>O " + p("braun-bt5525-series-5", "Braun Series 5 BT5525") + " é a alternativa da Braun: 40 comprimentos em intervalos de 0,5 mm, com bloqueio para o pente não mudar a meio, e bateria de lítio até 120 minutos. É o que escolhíamos para quem apara a barba muitas vezes e não quer pensar na carga.</li></ul>" +
-          "<p>Nos dois Philips, os pentes chegam aos 20 mm: servem barba curta a média. Numa barba comprida, a forma faz-se com tesoura e pente, e o aparador fica para os contornos e o pescoço.</p>" +
+          "<p>Se gostas de linhas bem marcadas no pescoço e nas bochechas, vê o " + p("philips-oneblade-pro-360", "Philips OneBlade Pro 360") + ": não é só de barba, mas faz os contornos com a aresta da lâmina.</p><p>O pente do 5000 chega aos 20 mm e o do 3000 aos 10 mm: servem barba curta a média. Numa barba comprida, a forma faz-se com tesoura e pente, e o aparador fica para os contornos e o pescoço.</p>" +
           amz("B0F71KRBPP", "philips-bt5765-series-5000")
       },
       {
@@ -96,7 +96,7 @@ module.exports = [
         html: "<p>As características publicadas pelos fabricantes na Amazon.es. Onde a marca não indica o valor, fica um traço.</p>" +
           "<div class=\"oc-compare-wrap\"><table class=\"oc-compare-table oc-numbers-table\"><thead><tr><th scope=\"col\">Aparador</th><th scope=\"col\">Tipo</th><th scope=\"col\">Comprimentos</th><th scope=\"col\">Bateria</th><th scope=\"col\">Água</th></tr></thead><tbody>" +
           row("philips-bt5765-series-5000", "Philips Série 5000 BT5765", "Só barba", "40 posições, pentes de 0,4 a 20 mm", "—", "100% à prova de água") +
-          row("philips-bt7670-series-7000", "Philips Série 7000 BT7670", "Só barba, com cabeça larga", "40 posições, pentes de 0,4 a 20 mm", "—", "100% resistente à água") +
+          row("philips-oneblade-pro-360", "Philips OneBlade Pro 360", "Aparar, contornos e corpo", "20 posições, 0,4 a 10 mm", "Até 120 min", "100% resistente à água") +
           row("braun-bt5525-series-5", "Braun Series 5 BT5525", "Só barba", "40 comprimentos, passos de 0,5 mm", "Até 120 min (lítio)", "100% à prova de água") +
           row("philips-bt3619-series-3000", "Philips Série 3000 BT3619", "Só barba", "20 comprimentos, 0,5 a 10 mm", "—", "100% à prova de água") +
           row("philips-mg3930-series-3000", "Philips Série 3000 MG3930", "Tudo em um (7)", "10 comprimentos, 0,5 a 16 mm", "Cerca de 60 min (USB)", "—") +
