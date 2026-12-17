@@ -16,7 +16,9 @@ module.exports = {
     "perfume barbearia", "desodorizante homem",
     // temas tabu / envergonhados (20/11): compra-se às escondidas
     "fibras capilares", "disfarcar calvicie", "protese capilar homem", "corretor olheiras homem", "maquilhagem homem",
-    "creme depilatorio homem", "gel intimo homem", "minoxidil barba", "derma roller barba", "suor axilas homem"
+    "creme depilatorio homem", "gel intimo homem", "minoxidil barba", "derma roller barba", "suor axilas homem",
+    // pecas de substituicao (14/12): quem ja tem a maquina e procura a cabeca certa
+    "laminas maquina de barbear", "cabeca maquina de barbear", "laminas braun", "laminas philips", "cabeca braun serie"
   ],
   // Prefixos/sufixos que mostram intenção (compra, dúvida). Terminar em espaço = prefixo.
   MODIFICADORES_PT: ["melhor ", "qual ", "como ", "para", "de"],
@@ -29,7 +31,8 @@ module.exports = {
     "nariz", "orejas pelo", "depiladora hombre", "corporal hombre", "kit barba", "regalo hombre",
     "barbero", "barberia", "tijeras pelo", "peine barba", "cepillo barba", "secador hombre", "cepillo alisador",
     "fibras capilares", "corrector ojeras hombre", "maquillaje hombre", "crema depilatoria hombre", "gel intimo hombre",
-    "desodorante intimo hombre", "minoxidil barba", "derma roller barba", "afeitadora espalda"
+    "desodorante intimo hombre", "minoxidil barba", "derma roller barba", "afeitadora espalda",
+    "cabezal braun", "recambio braun", "cabezal philips afeitadora", "recambio afeitadora"
   ],
   // Um termo só conta se tiver uma destas palavras (sem acentos).
   NICHO: [
@@ -50,7 +53,7 @@ module.exports = {
     "olx", "usada", "segunda mao", "aluguer", "emprego", "curso", "formacao", "perto de mim", "horario", "preco corte",
     "disfraz", "fantasia", "halloween", "carnaval", "bruja", "bruxa", "conejo", "postizo", "postico", "piercing", "pirata", "barba negra",
     "paraguai", "calvin klein", "juguete", "brinquedo", "peluche", "muneca", "opinel", "orejas pelo", "orelhas cabelo", "barba falsa", "ghd",
-    "victorinox", "multiusos", "tactica", "supervivencia", "thermomix", "cocina", "peluca", "caza", "pesca", "ensalada", "atun"
+    "victorinox", "multiusos", "tactica", "supervivencia", "thermomix", "cocina", "peluca", "caza", "pesca", "ensalada", "atun", "hitler", "poyato", "hobbes", "homem aranha", "gnomo", "pai natal", "sushi"
   ],
   // Saúde: o radar marca com ⚕ (só factos do fabricante; quando é doença, o artigo remete para o médico).
   SAUDE: ["queda", "calvicie", "minoxidil", "alopecia", "finasterida", "caspa", "dermatite", "acne", "psoriase", "foliculite", "alergia"],
