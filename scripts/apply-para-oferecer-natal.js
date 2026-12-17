@@ -52,7 +52,7 @@ const TOP = [
   ["philips-mg3930-series-3000", "Para quem já tem barba", "7 acessórios para barba, cabelo, nariz e orelhas"],
   ["philips-oneblade-360-qp2724", "Barba de poucos dias", "Apara, contorna e rapa com a mesma lâmina; usa-se no duche"],
   ["panasonic-er-gn30", "Prenda pequena e útil", "Aparador de nariz e orelhas, lavável debaixo da torneira"],
-  ["loreal-men-expert-power-age-rotina", "Pack de rosto", "Sérum e creme anti-idade com ácido hialurónico numa necessaire"],
+  ["loreal-men-expert-power-age-3-em-1", "Pack de rosto", "Creme, sérum e contorno de olhos anti-idade com ácido hialurónico"],
   ["nivea-men-pack-neceser", "Pack do dia a dia", "Creme de rosto, creme em lata, after shave e desodorizante"]
 ];
 
@@ -126,7 +126,7 @@ function buildTop() {
       '<div class="hero-actions"><a class="btn btn-primary" href="#por-pessoa">Escolher por pessoa</a><a class="btn btn-soft" href="#top-escolhas">Ver as mais fáceis de acertar</a></div></div>' +
       '<div class="hero-side"><div class="shop-mini-grid">' +
         heroMini("oukzon-kit-barba-10-em-1", "Para quem tem barba e ainda não tem rotina: lavagem, óleo, bálsamo e ferramentas num só kit.") +
-        heroMini("loreal-men-expert-power-age-rotina", "Para quem começa a cuidar da pele: sérum e creme numa necessaire.") +
+        heroMini("loreal-men-expert-power-age-3-em-1", "Para quem começa a cuidar da pele: creme, sérum e contorno de olhos da mesma linha.") +
       '</div><div class="store-note"><strong>' + esc(SEASON.noteTitle) + "</strong><p>" + esc(SEASON.noteText) + "</p></div></div>" +
     "</div></div></section>" +
     '<section class="section" id="top-escolhas"><div class="container"><div class="section-header section-header--compact"><div><span class="eyebrow">As mais fáceis de acertar</span>' +

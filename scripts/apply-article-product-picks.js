@@ -250,7 +250,7 @@ const PICKS = {
       ["remington-mb320c", "Barba ou bigode", "Lâminas de cerâmica sem óleo e janela que mostra o comprimento."],
       ["panasonic-er-gn30", "Prenda pequena", "Aparador de nariz e orelhas com lâmina de fio duplo, lavável."],
       ["king-c-rotina", "Faz a barba à lâmina", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
-      ["loreal-men-expert-power-age-rotina", "Pai que tem tudo", "Sérum e creme anti-idade com ácido hialurónico numa necessaire."]
+      ["loreal-men-expert-power-age-3-em-1", "Pai que tem tudo", "Creme, sérum e contorno de olhos anti-idade com ácido hialurónico."]
     ]
   },
   "prendas-de-natal-para-homem": {
@@ -517,7 +517,7 @@ const STICKY = {
     after: "produtos-recomendados"
   },
   "prendas-de-natal-para-homem": {
-    product: "loreal-men-expert-power-age-rotina",
+    product: "loreal-men-expert-power-age-3-em-1",
     label: "A prenda mais fácil",
     after: "produtos-recomendados"
   },
