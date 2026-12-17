@@ -39,7 +39,7 @@ const PICKS = {
       ["toppik-fibras-capilares-castanho-escuro", "Fibras capilares", "Queratina que se agarra ao cabelo fino. Castanho escuro, vendida pela Amazon."],
       ["imperio-fibras-capilares", "Sem queratina", "Algodão orgânico, 10 cores. Fixa-se com laca."],
       ["philips-hs7980-head-shaver", "Rapar a cabeça", "Cabeça flexível a 360°, feita para o couro cabeludo."],
-      ["skull-shaver-pitbull-sx5", "Rapar, na palma da mão", "Shaver com pega ergonómica, resistente à água."]
+      ["remington-rx5-xr1501", "Rapar, na palma da mão", "Shaver de palma com cinco cabeças, à prova de água."]
     ]
   },
   "creme-depilatorio-homem-como-usar": {
@@ -279,7 +279,7 @@ const PICKS = {
     title: "Para a cabeça rapada",
     items: [
       ["philips-hs7980-head-shaver", "A nossa escolha", "Cabeça flexível a 360°, 36 lâminas ComfortCut e até 90 minutos de bateria."],
-      ["skull-shaver-pitbull-sx5", "Pega na palma da mão", "Shaver de cabeça e rosto, resistente à água (IPX6)."],
+      ["remington-rx5-xr1501", "Pega na palma da mão", "Cinco cabeças flexíveis e aparador de detalhe, 100% à prova de água."],
       ["philips-hc5630-series-5000", "Para cabeça com sombra", "Máquina que desce aos 0,5 mm, com 90 minutos sem fio."],
       ["philips-mg3930-series-3000", "Para a barba", "10 comprimentos, de 0,5 a 16 mm, para a barba a condizer."]
     ]

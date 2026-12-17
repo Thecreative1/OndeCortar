@@ -29,6 +29,6 @@ module.exports = [
     limits: ["na Amazon.es é vendida por um vendedor externo, não pela Amazon", "pede laca para fixar e, como todas as fibras, não resulta em zonas sem cabelo"],
     categories: ["cuidados-de-cabelo"],
     articles: [ART],
-    related: ["toppik-fibras-capilares-castanho-escuro", "skull-shaver-pitbull-sx5", "just-for-men-control-gx-cabelo"]
+    related: ["toppik-fibras-capilares-castanho-escuro", "remington-rx5-xr1501", "just-for-men-control-gx-cabelo"]
   }
 ];
