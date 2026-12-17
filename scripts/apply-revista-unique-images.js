@@ -31,6 +31,7 @@ const NEW_HEROES = {
   "po-texturizante-e-spray-de-sal-cabelo-homem": ["po-texturizante-cabelo-homem.jpg", "Homem de casaco de ganga, com o cabelo penteado para o lado com volume e textura e os lados curtos"],
   "tinta-para-barba-como-pintar-a-barba-branca": ["tinta-para-barba.jpg", "Homem de meia-idade com barba aparada e grisalha, de casaco claro, a olhar para a câmara"],
   "como-aparar-pelos-intimos-masculinos": ["aparar-pelos-intimos-masculinos.jpg", "Duas toalhas de banho dobradas, uma vermelha e outra azul, sobre uma mesa branca"],
+  "cabeca-maquina-de-barbear-quando-trocar-e-qual-comprar": ["cabeca-maquina-de-barbear.jpg", "Máquina de barbear rotativa preta sobre fundo escuro"],
   "laminas-oneblade-qual-comprar-e-quanto-duram": ["laminas-oneblade-aparador-philips.jpg", "Lâmina de um aparador em grande plano, sobre fundo escuro"],
   "melhor-aparador-de-barba": ["aparador-pente-barba.jpg", "Aparador com pente guia a aparar uma barba, em grande plano a preto e branco"],
   "o-que-oferecer-ao-pai": ["prenda-pai.jpg", "Barbeiro de óculos a fazer a barba a um cliente mais velho numa barbearia antiga"],

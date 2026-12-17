@@ -102,6 +102,16 @@ const PICKS = {
       ["philips-oneblade-laminas-skinprotect", "Lâminas para a zona íntima", "Lâminas SkinProtect do Intimate; também encaixam em qualquer OneBlade."]
     ]
   },
+  "cabeca-maquina-de-barbear-quando-trocar-e-qual-comprar": {
+    title: "Cabeças originais para as máquinas da nossa seleção",
+    items: [
+      ["braun-cabeca-54b-series-5", "Braun Series 5 recente", "Gerações 50, 51 e 52, como a 51-B1000s."],
+      ["braun-cabeca-21b-series-3", "Braun Series 3", "Todas as gerações da Series 3, como a 310S."],
+      ["braun-cabeca-96m-series-9", "Braun Series 9", "A cabeça da Series 9 Pro+, serve em todas as Series 9."],
+      ["philips-cabeca-sh71", "Philips Série 7000", "Três cabeças para todas as S7000, como a S7887."],
+      ["philips-cabeca-sh30", "Philips Série 3000 e X3000", "Duas caixas de três cabeças, como para a X3053."]
+    ]
+  },
   "laminas-oneblade-qual-comprar-e-quanto-duram": {
     title: "Lâminas e máquinas OneBlade",
     items: [
@@ -616,7 +626,8 @@ function applySticky(articleSlug, config, stats) {
   const file = "revista/" + articleSlug + "/index.html";
   let html = read(file);
   // remove a versão anterior (idempotente: volta a gerar a partir dos dados atuais)
-  html = html.replace(/\n  <!-- OC-ARTICLE-STICKY -->[\s\S]*?<\/script>\n(?=<\/body>)/, "");
+  // \r?\n: no Windows, depois de um git checkout, a página vem com CRLF e sem isto a barra antiga ficava (duplicada)
+  html = html.replace(/\r?\n  <!-- OC-ARTICLE-STICKY -->[\s\S]*?<\/script>\r?\n(?=<\/body>)/, "");
   if (!html.includes('id="' + config.after + '"')) throw new Error("Secção #" + config.after + " em falta em " + file);
   const product = loadProduct(config.product);
   const block =
