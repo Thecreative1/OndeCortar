@@ -29,7 +29,7 @@ const WATCH = [
   {
     id: "maquinas", title: "Máquinas de cortar cabelo", intro: "As máquinas que recomendamos para cortar em casa — boas candidatas a esperar pela Black Friday se não tens pressa.",
     items: [
-      ["philips-hc5630-series-5000", "Melhor para cortar em casa", "28 comprimentos numa roda, lâminas autoafiáveis e 90 minutos sem fio."],
+      ["philips-hc5650-series-5000", "Melhor para cortar em casa", "28 comprimentos numa roda, lâminas autoafiáveis e 90 minutos sem fio."],
       ["remington-hc5811-genius", "Kit completo", "Lâminas de cerâmica, 10 pentes até 40 mm e mala de alumínio com capa e tesoura."],
       ["wahl-rapid-clip", "Melhor sem fios", "Até 120 minutos de bateria e 10 pentes de 3 a 28 mm."],
       ["babylisspro-chromfx-clipper", "Profissional e fades", "Lâmina de aço japonês de 45 mm, até 2 horas sem fio e base de carga."]
@@ -58,7 +58,7 @@ const WATCH = [
 const TIPS = [
   ["Decide antes de começar", "Escolhe já o modelo que queres. Durante a Black Friday há centenas de ofertas e é fácil acabar a comprar o que não precisas."],
   ["Confirma o preço dos últimos meses", "Um desconto só é real se o preço estiver abaixo do habitual. Ferramentas de histórico de preços ajudam a ver se a subida antes do desconto foi artificial."],
-  ["Confirma o modelo exato", "Marcas como Philips e Braun têm versões com nomes quase iguais e acessórios diferentes. Compara o número de modelo (ex.: HC5630/15) antes de comprar."],
+  ["Confirma o modelo exato", "Marcas como Philips e Braun têm versões com nomes quase iguais e acessórios diferentes. Compara o número de modelo (ex.: HC5650/15) antes de comprar."],
   ["Vê quem vende e envia", "Prefere artigos vendidos ou enviados pela Amazon: a devolução e a garantia são mais simples."]
 ];
 
@@ -140,7 +140,7 @@ swap(/<title>[\s\S]*?<meta property="og:image"[^>]*\/>/,
   '  <meta property="og:description" content="' + esc(description) + '" />\n' +
   '  <meta property="og:url" content="' + URL + '" />\n' +
   '  <meta property="og:type" content="website" />\n' +
-  '  <meta property="og:image" content="https://ondecortar.pt/imagens/produtos/philips-hc5630.jpg" />', "meta");
+  '  <meta property="og:image" content="https://ondecortar.pt/imagens/produtos/philips-hc5650.jpg" />', "meta");
 swap(/(<script type="application\/ld\+json"[^>]*>[^<]*<\/script>\s*)+(?=<script defer src="\.\.\/\.\.\/oc-analytics\.js")/,
   '<script type="application/ld+json" data-ondecortar-ld="true">' + JSON.stringify(itemList) + '</script>\n' +
   '  <script type="application/ld+json" data-ondecortar-ld="true">' + JSON.stringify(crumbs) + '</script>\n  ', "json-ld");

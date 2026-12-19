@@ -108,7 +108,7 @@ module.exports = [
     description: "Remington ColourCut HC5035: máquina com fio, 9 pentes coloridos de 1,5 a 25 mm, alavanca de 0,5 a 2 mm e acessórios para o primeiro corte em casa.",
     porque: [
       "É a máquina mais fácil para quem nunca cortou o cabelo em casa: cada um dos 9 pentes tem uma cor, de 1,5 a 25 mm, e assim não se confunde o 2 com o 3 a meio do corte.",
-      "Funciona com fio, por isso não fica sem bateria a meio, e traz tesoura, pente, escova de pescoço e pentes para a zona das orelhas. Quem quer descer meio número sem trocar de pente fica melhor com a {{philips-hc5630-series-5000|Philips Série 5000}}."
+      "Funciona com fio, por isso não fica sem bateria a meio, e traz tesoura, pente, escova de pescoço e pentes para a zona das orelhas. Quem quer descer meio número sem trocar de pente fica melhor com a {{philips-hc5650-series-5000|Philips Série 5000}}."
     ],
     paraQuem: "Para quem vai fazer os primeiros cortes em casa e quer pentes fáceis de distinguir e tudo o que precisa na mesma caixa.",
     ficha: [
@@ -120,7 +120,7 @@ module.exports = [
       ["Na caixa", "Pentes para as orelhas, escova de limpeza, escova de pescoço, tesoura e pente"]
     ],
     fonte: FONTE,
-    versao: "A HC5035 é a versão com fio da ColourCut. Se procuras uma máquina sem fio, esta não é: vê a {{wahl-rapid-clip|Wahl Rapid Clip}} ou a {{philips-hc5630-series-5000|Philips Série 5000}}.",
+    versao: "A HC5035 é a versão com fio da ColourCut. Se procuras uma máquina sem fio, esta não é: vê a {{wahl-rapid-clip|Wahl Rapid Clip}} ou a {{philips-hc5650-series-5000|Philips Série 5000}}.",
     comoUsar: [
       "Escolhe o pente pela cor e começa pelo mais comprido.",
       "Usa a alavanca para afinar entre números (0,5 a 2 mm) sem trocar de pente.",
@@ -140,7 +140,7 @@ module.exports = [
     description: "Wahl Rapid Clip: máquina sem fio com até 120 minutos de autonomia, também com cabo, 10 pentes de 3 a 28 mm e lâminas que se tiram para limpar.",
     porque: [
       "Junta o melhor dos dois mundos para cortar em casa: até 120 minutos sem fio, segundo a Wahl, e a possibilidade de continuar com o cabo quando a bateria acaba.",
-      "Traz 10 pentes, de 3 a 28 mm, e as lâminas tiram-se para limpar, o que ajuda a manter a máquina higiénica. Para cortes muito curtos, a {{philips-hc5630-series-5000|Philips Série 5000}} desce até 0,5 mm."
+      "Traz 10 pentes, de 3 a 28 mm, e as lâminas tiram-se para limpar, o que ajuda a manter a máquina higiénica. Para cortes muito curtos, a {{philips-hc5650-series-5000|Philips Série 5000}} desce até 0,5 mm."
     ],
     paraQuem: "Para quem quer cortar em casa sem estar preso à tomada e não quer ficar sem máquina a meio do corte.",
     ficha: [
@@ -172,7 +172,7 @@ module.exports = [
     description: "Braun All-in-One Series 5 AIO5545: barba, cabelo, nariz, orelhas e corpo, 14 comprimentos de 3 a 21 mm, à prova de água e até 120 minutos de bateria.",
     porque: [
       "É a escolha para quem quer um só aparelho para tudo: apara a barba, corta o cabelo, trata do nariz e das orelhas e apara o corpo com a tecnologia SkinGuard, pensada para zonas sensíveis.",
-      "O pente da barba tem 14 comprimentos (3 a 21 mm), é 100% à prova de água e a bateria dura até 120 minutos, segundo a Braun. Para cortar o cabelo com frequência, uma máquina dedicada como a {{philips-hc5630-series-5000|Philips Série 5000}} dá mais controlo."
+      "O pente da barba tem 14 comprimentos (3 a 21 mm), é 100% à prova de água e a bateria dura até 120 minutos, segundo a Braun. Para cortar o cabelo com frequência, uma máquina dedicada como a {{philips-hc5650-series-5000|Philips Série 5000}} dá mais controlo."
     ],
     paraQuem: "Para quem quer resolver barba, cabelo, nariz, orelhas e corpo com o mesmo aparelho e sem encher a gaveta.",
     ficha: [

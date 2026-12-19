@@ -67,7 +67,7 @@ module.exports = [
       },
       {
         h2: "Se preferes sombra: máquina sem pente",
-        html: "<p>Para a cabeça com sombra, uma boa máquina de cortar cabelo faz o trabalho. A <a href=\"../../produto/philips-hc5630-series-5000/\">Philips Series 5000 HC5630</a> desce até aos <strong>0,5 mm</strong> na roda de ajuste e trabalha até 90 minutos sem fio — e serve também para quem quer voltar a deixar crescer. Para os números, vê <a href=\"../../revista/buzz-cut-corte-militar-que-numero-pedir/\">buzz cut e que número pedir</a>.</p>" + amz("B07TPW789G", "philips-hc5630-series-5000")
+        html: "<p>Para a cabeça com sombra, uma boa máquina de cortar cabelo faz o trabalho. A <a href=\"../../produto/philips-hc5650-series-5000/\">Philips Series 5000 HC5650</a> desce até aos <strong>0,5 mm</strong> na roda de ajuste e trabalha até 90 minutos sem fio — e serve também para quem quer voltar a deixar crescer. Para os números, vê <a href=\"../../revista/buzz-cut-corte-militar-que-numero-pedir/\">buzz cut e que número pedir</a>.</p>" + amz("B07TPW789G", "philips-hc5650-series-5000")
       },
       {
         id: "passo-a-passo",

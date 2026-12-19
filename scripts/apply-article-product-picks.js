@@ -136,7 +136,7 @@ const PICKS = {
   "como-cortar-o-cabelo-em-casa-com-maquina": {
     title: "O que usar para cortar em casa",
     items: [
-      ["philips-hc5630-series-5000", "Melhor no geral", "28 comprimentos (0,5–28 mm) numa roda: desces meio número sem trocar de pente."],
+      ["philips-hc5650-series-5000", "Melhor no geral", "28 comprimentos (0,5–28 mm) numa roda: desces meio número sem trocar de pente."],
       ["wahl-rapid-clip", "Para cortar sozinho", "Sem fio, até 120 minutos: roda na nuca sem o cabo a prender. 10 pentes de 3 a 28 mm."],
       ["remington-colourcut-hc5035", "Para o primeiro corte", "9 pentes coloridos de 1,5 a 25 mm, para não confundir o 2 com o 3."],
       ["ecence-capa-corte", "Capa", "Impermeável e fácil de limpar depois de cada corte."]
@@ -145,7 +145,7 @@ const PICKS = {
   "numeros-da-maquina-de-cortar-cabelo": {
     title: "Máquinas com os milímetros marcados",
     items: [
-      ["philips-hc5630-series-5000", "Roda de ajuste", "28 comprimentos entre 0,5 e 28 mm, marcados na própria máquina."],
+      ["philips-hc5650-series-5000", "Roda de ajuste", "28 comprimentos entre 0,5 e 28 mm, marcados na própria máquina."],
       ["remington-colourcut-hc5035", "Pentes coloridos", "9 pentes de 1,5 a 25 mm, cada um com a sua cor."],
       ["wahl-rapid-clip", "Sem fios", "10 pentes de 3 a 28 mm e até 120 minutos sem fio."]
     ]
@@ -153,7 +153,7 @@ const PICKS = {
   "buzz-cut-corte-militar-que-numero-pedir": {
     title: "Para manter o buzz cut em casa",
     items: [
-      ["philips-hc5630-series-5000", "Melhor no geral", "Do 0,5 aos 28 mm na mesma roda: serve o buzz cut curto e o mais comprido."],
+      ["philips-hc5650-series-5000", "Melhor no geral", "Do 0,5 aos 28 mm na mesma roda: serve o buzz cut curto e o mais comprido."],
       ["wahl-rapid-clip", "Sem fios", "Até 120 minutos sem fio e 10 pentes de 3 a 28 mm."],
       ["remington-hc5811-genius", "Kit completo", "Lâminas de cerâmica autoafiáveis, com fio ou bateria."]
     ]
@@ -279,7 +279,7 @@ const PICKS = {
     items: [
       ["viking-revolution-beard-grooming-kit", "Barba sem rotina", "Escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação."],
       ["philips-mg3930-series-3000", "Barba já tratada", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
-      ["philips-hc5630-series-5000", "Corta o cabelo em casa", "28 comprimentos numa roda, lâminas autoafiáveis e 90 minutos sem fio."],
+      ["philips-hc5650-series-5000", "Corta o cabelo em casa", "28 comprimentos numa roda, lâminas autoafiáveis e 90 minutos sem fio."],
       ["king-c-rotina", "Gosta de rituais", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
       ["braun-aio7545-series-7", "Prático", "12 em 1 para barba, cabelo, orelhas, nariz e corpo."],
       ["panasonic-er-gn30", "Presente pequeno", "Aparador de nariz e orelhas com lâmina protegida e lavável."]
@@ -290,7 +290,7 @@ const PICKS = {
     items: [
       ["philips-hs7980-head-shaver", "A nossa escolha", "Cabeça flexível a 360°, 36 lâminas ComfortCut e até 90 minutos de bateria."],
       ["remington-rx5-xr1501", "Pega na palma da mão", "Cinco cabeças flexíveis e aparador de detalhe, 100% à prova de água."],
-      ["philips-hc5630-series-5000", "Para cabeça com sombra", "Máquina que desce aos 0,5 mm, com 90 minutos sem fio."],
+      ["philips-hc5650-series-5000", "Para cabeça com sombra", "Máquina que desce aos 0,5 mm, com 90 minutos sem fio."],
       ["philips-mg3930-series-3000", "Para a barba", "10 comprimentos, de 0,5 a 16 mm, para a barba a condizer."]
     ]
   },
@@ -482,7 +482,7 @@ const STICKY = {
     after: "tipo-de-pele"
   },
   "melhores-maquinas-para-cortar-cabelo-em-casa": {
-    product: "philips-hc5630-series-5000",
+    product: "philips-hc5650-series-5000",
     label: "Melhor no geral",
     after: "melhores-maquinas"
   },

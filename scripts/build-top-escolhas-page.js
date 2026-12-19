@@ -26,7 +26,7 @@ const GROUPS = [
     id: "cabelo", title: "Para cortar o cabelo",
     intro: "Máquinas para manter o corte em casa, do primeiro corte ao uso semanal.",
     items: [
-      ["philips-hc5630-series-5000", "Melhor para cortar em casa", "melhores-maquinas-para-cortar-cabelo-em-casa"],
+      ["philips-hc5650-series-5000", "Melhor para cortar em casa", "melhores-maquinas-para-cortar-cabelo-em-casa"],
       ["remington-colourcut-hc5035", "Melhor para começar", "7-erros-ao-comprar-uma-maquina-de-cortar-cabelo-barata"],
       ["wahl-rapid-clip", "Melhor sem fios", "melhores-maquinas-para-cortar-cabelo-em-casa"],
       ["braun-series-5-aio5545", "Cabelo, barba e corpo num só aparelho", "trimmer-vs-shaver-diferencas-reais"]
@@ -131,7 +131,7 @@ swap(/<title>[\s\S]*?<meta property="og:image"[^>]*\/>/,
   '  <meta property="og:description" content="' + esc(description) + '" />\n' +
   '  <meta property="og:url" content="' + URL + '" />\n' +
   '  <meta property="og:type" content="website" />\n' +
-  '  <meta property="og:image" content="https://ondecortar.pt/imagens/produtos/philips-hc5630.jpg" />', "meta");
+  '  <meta property="og:image" content="https://ondecortar.pt/imagens/produtos/philips-hc5650.jpg" />', "meta");
 swap(/(<script type="application\/ld\+json"[^>]*>[^<]*<\/script>\s*)+(?=<script defer src="\.\.\/\.\.\/oc-analytics\.js")/,
   '<script type="application/ld+json" data-ondecortar-ld="true">' + JSON.stringify(itemList) + "</script>\n" +
   '  <script type="application/ld+json" data-ondecortar-ld="true">' + JSON.stringify(crumbs) + "</script>\n  ", "json-ld");

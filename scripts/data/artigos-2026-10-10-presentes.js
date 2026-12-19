@@ -58,7 +58,7 @@ module.exports = [
       },
       {
         h2: "O que corta o cabelo em casa",
-        html: "<p>Se ele corta o cabelo sozinho — ou se és tu que lhe cortas —, uma máquina melhor poupa tempo e idas à barbearia. A <a href=\"../../produto/philips-hc5630-series-5000/\">Philips Series 5000 HC5630</a> tem <strong>28 comprimentos numa roda</strong>, de 0,5 a 28 mm, lâminas autoafiáveis e até 90 minutos sem fio.</p><p>Para completar, uma <a href=\"../../produto/candure-tesoura-cabeleireiro/\">tesoura de cabeleireiro</a> para o topo. Vê <a href=\"../../revista/como-cortar-cabelo-masculino-com-tesoura-em-casa/\">como cortar à tesoura em casa</a>.</p><p><strong>Quando não oferecer:</strong> se ele corta todos os dias numa barbearia — aí compensa uma máquina profissional.</p>" + amz("B07TPW789G", "philips-hc5630-series-5000")
+        html: "<p>Se ele corta o cabelo sozinho — ou se és tu que lhe cortas —, uma máquina melhor poupa tempo e idas à barbearia. A <a href=\"../../produto/philips-hc5650-series-5000/\">Philips Series 5000 HC5650</a> tem <strong>28 comprimentos numa roda</strong>, de 0,5 a 28 mm, lâminas autoafiáveis e até 90 minutos sem fio.</p><p>Para completar, uma <a href=\"../../produto/candure-tesoura-cabeleireiro/\">tesoura de cabeleireiro</a> para o topo. Vê <a href=\"../../revista/como-cortar-cabelo-masculino-com-tesoura-em-casa/\">como cortar à tesoura em casa</a>.</p><p><strong>Quando não oferecer:</strong> se ele corta todos os dias numa barbearia — aí compensa uma máquina profissional.</p>" + amz("B07TPW789G", "philips-hc5650-series-5000")
       },
       {
         h2: "O que gosta de rituais",

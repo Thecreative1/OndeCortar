@@ -82,7 +82,7 @@ function compareBlock(cards) {
 // `why` resume o que o próprio artigo já diz (ver "Resposta rápida" de cada um).
 const SINGLE_PICKS = {
   "melhores-maquinas-para-cortar-cabelo-em-casa": {
-    slug: "philips-hc5630-series-5000",
+    slug: "philips-hc5650-series-5000",
     why: "É a escolha mais segura para a maioria das pessoas que vai cortar em casa: 28 comprimentos numa roda de ajuste, lâminas autoafiáveis e até 90 minutos sem fio."
   },
   "navalha-classica-ou-maquina-de-seguranca-diferencas-reais": {

@@ -67,7 +67,7 @@ module.exports = [
       },
       {
         h2: "Números nas máquinas para casa",
-        html: "<p>Muitas máquinas domésticas não usam números: indicam diretamente os milímetros em cada pente ou numa roda de ajuste. A Philips Series 5000 HC5630, por exemplo, tem uma roda com 28 posições entre 0,5 e 28 mm; a Remington ColourCut traz pentes coloridos de 1,5 a 25 mm. É a forma mais segura de acertar: lê o valor gravado no pente e usa a tabela acima como referência.</p><p>Quando a tua máquina usa números, confirma a correspondência no manual — o «número 2» de uma marca pode ter um milímetro a mais ou a menos do que o de outra. Se estás a escolher máquina, o nosso guia das <a href=\"../../revista/melhores-maquinas-para-cortar-cabelo-em-casa/\">melhores máquinas para cortar cabelo em casa</a> compara pentes e comprimentos de cada uma.</p>"
+        html: "<p>Muitas máquinas domésticas não usam números: indicam diretamente os milímetros em cada pente ou numa roda de ajuste. A Philips Series 5000 HC5650, por exemplo, tem uma roda com 28 posições entre 0,5 e 28 mm; a Remington ColourCut traz pentes coloridos de 1,5 a 25 mm. É a forma mais segura de acertar: lê o valor gravado no pente e usa a tabela acima como referência.</p><p>Quando a tua máquina usa números, confirma a correspondência no manual — o «número 2» de uma marca pode ter um milímetro a mais ou a menos do que o de outra. Se estás a escolher máquina, o nosso guia das <a href=\"../../revista/melhores-maquinas-para-cortar-cabelo-em-casa/\">melhores máquinas para cortar cabelo em casa</a> compara pentes e comprimentos de cada uma.</p>"
       },
       {
         h2: "Como usar os pentes sem errar",

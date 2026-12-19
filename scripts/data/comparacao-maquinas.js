@@ -6,7 +6,7 @@ module.exports = {
   title: "Comparar as 13 máquinas num relance",
   intro: "Características publicadas pelos fabricantes na Amazon.es, verificadas em setembro de 2026. Preço e disponibilidade confirmam-se na Amazon.es.",
   rows: [
-    { slug: "philips-hc5630-series-5000", bestFor: "Cortar em casa", power: "Sem fios", runtime: "até 90 min", lengths: "0,5–28 mm (28 posições)" },
+    { slug: "philips-hc5650-series-5000", bestFor: "Cortar em casa", power: "Sem fios ou com fio", runtime: "até 90 min", lengths: "0,5–28 mm (28 posições)" },
     { slug: "remington-colourcut-hc5035", bestFor: "Primeira máquina", power: "Com fio", runtime: "—", lengths: "1,5–25 mm (9 pentes)" },
     { slug: "wahl-rapid-clip", bestFor: "Sem fios, sessões longas", power: "Sem fios ou com fio", runtime: "até 120 min", lengths: "3–28 mm (10 pentes)" },
     { slug: "remington-hc5811-genius", bestFor: "Kit completo", power: "Sem fios ou com fio", runtime: "até 50 min", lengths: "3–40 mm (10 pentes)" },
