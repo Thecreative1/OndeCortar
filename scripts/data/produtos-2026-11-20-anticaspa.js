@@ -6,7 +6,7 @@
 const ART = "champo-anticaspa-homem-qual-escolher";
 module.exports = [
   {
-    slug: "vichy-dercos-anticaspa-oleoso", name: "Vichy Dercos champô anticaspa, cabelo normal a oleoso (200 ml)", brand: "Vichy", asin: "B00VTQXARE",
+    slug: "vichy-dercos-anticaspa-oleoso", name: "Vichy Dercos champô anticaspa, cabelo normal a oleoso (390 ml)", brand: "Vichy", asin: "B00WN2BY7G",
     image: "imagens/produtos/vichy-dercos-anticaspa-oleoso.jpg", alt: "Frasco do champô Vichy Dercos anticaspa DS para cabelo normal a oleoso, com selénio DS e ácido salicílico",
     bestFor: "Caspa persistente, cabelo oleoso",
     summary: "Indicado para quem tem caspa que não larga, cabelo normal a oleoso e comichão.",

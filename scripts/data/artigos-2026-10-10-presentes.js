@@ -50,7 +50,7 @@ module.exports = [
       {
         id: "por-perfil",
         h2: "O que tem barba e não tem rotina",
-        html: "<p>É o presente mais fácil de acertar. O <a href=\"../../produto/viking-revolution-beard-grooming-kit/\">Viking Revolution Beard Grooming Kit</a> junta <strong>escova, pente, bálsamo, óleo e tesoura</strong> numa caixa de apresentação — tudo o que faz falta para começar, sem ter de escolher peça a peça.</p><p><strong>Quando não oferecer:</strong> se ele já tem uma rotina montada, vai repetir peças. Aí, vê a ideia seguinte.</p>" + amz("B07B53Q3BX", "viking-revolution-beard-grooming-kit")
+        html: "<p>É o presente mais fácil de acertar. O <a href=\"../../produto/viking-sandalwood/\">Viking Revolution Sandalwood</a> junta <strong>champô, condicionador, óleo, bálsamo e pente</strong>, com aroma a sândalo: o básico para começar, sem ter de escolher peça a peça.</p><p><strong>Quando não oferecer:</strong> se ele já tem uma rotina montada, vai repetir peças. Aí, vê a ideia seguinte.</p>" + amz("B07B53Q3BX", "viking-sandalwood")
       },
       {
         h2: "O que já tem a barba bem tratada",

@@ -28,7 +28,7 @@ module.exports = [
     subcopy: "Antes de olhar para marcas, responde a uma pergunta: como é a barba dele? Abaixo tens o kit certo para cada caso, o que vem em cada caixa e o que confirmar antes de encomendar.",
     heroActions: [["#pela-barba", "Escolher pela barba dele"], ["#o-que-traz", "Ver o que traz cada kit"]],
     quick: [
-      ["Ele tem barba média ou comprida e nenhuma rotina?", "Um kit de cuidado com champô, óleo, bálsamo e escova: o Viking Revolution Sandalwood, ou o Oukzon 10 em 1, que traz também condicionador."],
+      ["Ele tem barba média ou comprida e nenhuma rotina?", "Um kit de cuidado com champô, óleo, bálsamo e pente: o Viking Revolution Sandalwood, ou o Oukzon 10 em 1, que traz também escova e tesoura."],
       ["Tem barba curta, de poucos dias?", "Um kit com aparador, como o King C. Gillette Beard Trimmer Pro (roda de 40 comprimentos). Óleos e bálsamos servem pouco a barba curta."],
       ["Faz a barba todos os dias?", "Um kit de barbear clássico: a King C. Gillette Rotina Clássica junta máquina de segurança, pincel, creme e amaciador."],
       ["E se ele não tem barba nenhuma?", "Não ofereças um kit de barba. Um pack de rosto, como o NIVEA MEN Cuidado Completo, acerta mais."]
@@ -59,7 +59,7 @@ module.exports = [
       },
       {
         h2: "Quer o kit completo, com ferramentas para dar forma",
-        html: "<p>Para quem está a começar e não tem nada, um kit com ferramentas evita comprar peça a peça.</p><ul class=\"rich-list\"><li>O " + p("viking-revolution-beard-grooming-kit", "Viking Revolution Beard Grooming Kit") + " junta escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação. Quem já tem rotina montada pode repetir peças.</li><li>O " + p("viking-escova-kit", "Viking Revolution Kit de Escova e Pente") + " traz só as ferramentas: escova, pente e tesoura. Acerta em quem já tem óleo ou bálsamo; sozinho, não trata a barba.</li></ul><p>Entre os dois: o Grooming Kit para quem não tem nada, o de escova e pente para quem já usa óleo ou bálsamo.</p>" + amz("B07B53Q3BX", "viking-revolution-beard-grooming-kit")
+        html: "<p>Para quem está a começar e não tem nada, um kit com ferramentas evita comprar peça a peça.</p><ul class=\"rich-list\"><li>O " + p("oukzon-kit-barba-10-em-1", "Oukzon Kit de Barba 10 em 1") + ", de que já falámos, traz escova, pente, tesoura e pente modelador, além dos produtos. Quem já tem rotina montada pode repetir peças.</li><li>O " + p("viking-escova-kit", "Viking Revolution Kit de Escova e Pente") + " traz só as ferramentas: escova, pente e tesoura. Acerta em quem já tem óleo ou bálsamo; sozinho, não trata a barba.</li></ul><p>Entre os dois: o Oukzon para quem não tem nada, o de escova e pente para quem já usa óleo ou bálsamo.</p>" + amz("B08GYDSD72", "oukzon-kit-barba-10-em-1")
       },
       {
         h2: "Barba curta ou de poucos dias: kit com aparador",
@@ -76,7 +76,6 @@ module.exports = [
           "<div class=\"oc-compare-wrap\"><table class=\"oc-compare-table oc-numbers-table\"><thead><tr><th scope=\"col\">Kit</th><th scope=\"col\">O que traz</th><th scope=\"col\">Ferramentas</th><th scope=\"col\">Para quem</th></tr></thead><tbody>" +
           row("viking-sandalwood", "Viking Revolution Sandalwood", "Champô, condicionador, óleo, bálsamo", "Pente", "Barba comprida, sem rotina") +
           row("oukzon-kit-barba-10-em-1", "Oukzon 10 em 1", "Champô e condicionador (60 ml cada), óleo, bálsamo", "Escova, pente, tesoura, pente modelador, saco", "Barba comprida; quer condicionador") +
-          row("viking-revolution-beard-grooming-kit", "Viking Revolution Beard Grooming Kit", "Óleo, bálsamo", "Escova, pente, tesoura", "Primeiro kit, com ferramentas") +
           row("viking-escova-kit", "Viking Revolution Kit de Escova e Pente", "—", "Escova, pente, tesoura", "Quem já tem óleo ou bálsamo") +
           row("king-c-gillette-beard-trimmer-pro", "King C. Gillette Beard Trimmer Pro", "—", "Aparador sem fios, roda de 40 comprimentos, 4 pentes, cabeça de precisão", "Barba curta") +
           row("king-c-rotina", "King C. Gillette Rotina Clássica", "Creme de barbear, amaciador", "Máquina de segurança, pincel", "Faz a barba todos os dias") +

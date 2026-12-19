@@ -246,7 +246,6 @@ const PICKS = {
     items: [
       ["viking-sandalwood", "Barba comprida", "Champô, condicionador, óleo, bálsamo e pente, com aroma a sândalo."],
       ["oukzon-kit-barba-10-em-1", "Com condicionador", "Champô e condicionador de barba, óleo, bálsamo e ferramentas para dar forma."],
-      ["viking-revolution-beard-grooming-kit", "Primeiro kit", "Escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação."],
       ["viking-escova-kit", "Só as ferramentas", "Escova, pente e tesoura, para quem já tem óleo ou bálsamo."],
       ["king-c-gillette-beard-trimmer-pro", "Barba curta", "Aparador sem fios com roda de 40 comprimentos e pentes de degradê."],
       ["king-c-rotina", "Faz a barba todos os dias", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."]
@@ -277,7 +276,7 @@ const PICKS = {
   "presentes-para-namorado-ideias": {
     title: "Os presentes por perfil",
     items: [
-      ["viking-revolution-beard-grooming-kit", "Barba sem rotina", "Escova, pente, bálsamo, óleo e tesoura numa caixa de apresentação."],
+      ["viking-sandalwood", "Barba sem rotina", "Champô, condicionador, óleo, bálsamo e pente, com aroma a sândalo."],
       ["philips-mg3930-series-3000", "Barba já tratada", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["philips-hc5650-series-5000", "Corta o cabelo em casa", "28 comprimentos numa roda, lâminas autoafiáveis e 90 minutos sem fio."],
       ["king-c-rotina", "Gosta de rituais", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
@@ -532,7 +531,7 @@ const STICKY = {
     after: "produtos-recomendados"
   },
   "presentes-para-namorado-ideias": {
-    product: "viking-revolution-beard-grooming-kit",
+    product: "viking-sandalwood",
     label: "O presente mais fácil",
     after: "produtos-recomendados"
   },
