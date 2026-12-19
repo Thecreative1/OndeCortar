@@ -6,6 +6,7 @@
 module.exports = {
   "barbicide-desinfetante-pulverizador": "sem botão de compra desde 19/11; a Barbicide saiu da Amazon.es e não há substituto à altura — fica (decidido a 2026-11-27)",
   "wahl-super-taper": "a API responde ItemNotAccessible, mas a página da Amazon.es vende-o pela Amazon, em stock (visto por fetch a 2026-12-02); confirmar por fetch /dp/ de vez em quando",
+  "braun-series5-51-b1000s": "a API responde ItemNotAccessible desde 16/12, mas a página da Amazon.es vende-o pela Amazon, em stock (captura do utilizador, 2026-12-19) — rever a 2027-01-19",
   "la-roche-posay-anthelios-oil-control": "'Agotado temporalmente' (oscila desde 19/11); protetor solar procura-se no verão — rever em março de 2027; alternativa vendida pela Amazon: B0GNMZVJXR, Oil Control Fluid sem perfume (2026-12-02)",
   "nivea-men-pack-hyaluron": "compra-se pela Amazon, mas com 'Envío en 2 a 5 semanas' (API, 2026-12-09): já não chega antes do Natal — rever a 2026-12-16"
 };
