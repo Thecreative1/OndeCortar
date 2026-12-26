@@ -64,6 +64,7 @@ Notas para quem cita este site:
 - [Barbearias em Aveiro](https://ondecortar.pt/cidades/aveiro/): 5 barbearias
 - [Barbearias em Cantanhede](https://ondecortar.pt/cidades/cantanhede/): 5 barbearias
 - [Barbearias em Carcavelos](https://ondecortar.pt/cidades/carcavelos/): 5 barbearias
+- [Barbearias em Cascais](https://ondecortar.pt/cidades/cascais/): 5 barbearias
 - [Barbearias no Entroncamento](https://ondecortar.pt/cidades/entroncamento/): 5 barbearias
 - [Barbearias em Espinho](https://ondecortar.pt/cidades/espinho/): 5 barbearias
 - [Barbearias em Estarreja](https://ondecortar.pt/cidades/estarreja/): 5 barbearias
@@ -96,7 +97,6 @@ Notas para quem cita este site:
 - [Barbearias em Barcelos](https://ondecortar.pt/cidades/barcelos/): 4 barbearias
 - [Barbearias em Beja](https://ondecortar.pt/cidades/beja/): 4 barbearias
 - [Barbearias no Cartaxo](https://ondecortar.pt/cidades/cartaxo/): 4 barbearias
-- [Barbearias em Cascais](https://ondecortar.pt/cidades/cascais/): 4 barbearias
 - [Barbearias em Castelo Branco](https://ondecortar.pt/cidades/castelo-branco/): 4 barbearias
 - [Barbearias em Chaves](https://ondecortar.pt/cidades/chaves/): 4 barbearias
 - [Barbearias na Covilhã](https://ondecortar.pt/cidades/covilha/): 4 barbearias
@@ -176,7 +176,6 @@ Notas para quem cita este site:
 - [Barbearias em Ourique](https://ondecortar.pt/cidades/ourique/): 3 barbearias
 - [Barbearias na Pampilhosa do Botão](https://ondecortar.pt/cidades/pampilhosa-do-botao/): 3 barbearias
 - [Barbearias em Pardilhó](https://ondecortar.pt/cidades/pardilho/): 3 barbearias
-- [Barbearias na Parede - Jardins da Parede](https://ondecortar.pt/cidades/parede-jardins-da-parede/): 3 barbearias
 - [Barbearias em Paredes de Coura](https://ondecortar.pt/cidades/paredes-de-coura/): 3 barbearias
 - [Barbearias em Pinhel](https://ondecortar.pt/cidades/pinhel/): 3 barbearias
 - [Barbearias em Ponte de Sor](https://ondecortar.pt/cidades/ponte-de-sor/): 3 barbearias
@@ -253,6 +252,7 @@ Notas para quem cita este site:
 - [Barbearias no Nordeste](https://ondecortar.pt/cidades/nordeste/): 2 barbearias
 - [Barbearias em Paço de Sousa](https://ondecortar.pt/cidades/paco-de-sousa/): 2 barbearias
 - [Barbearias no Paião](https://ondecortar.pt/cidades/paiao/): 2 barbearias
+- [Barbearias na Parede - Jardins da Parede](https://ondecortar.pt/cidades/parede-jardins-da-parede/): 2 barbearias
 - [Barbearias em Penacova](https://ondecortar.pt/cidades/penacova/): 2 barbearias
 - [Barbearias em Penamacor](https://ondecortar.pt/cidades/penamacor/): 2 barbearias
 - [Barbearias em Portel](https://ondecortar.pt/cidades/portel/): 2 barbearias

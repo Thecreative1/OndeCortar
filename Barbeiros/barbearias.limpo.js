@@ -40458,10 +40458,10 @@ const barbearias = [
   {
     "nome": "Barbearia Nobre",
     "slug": "barbearia-nobre",
-    "distrito": null,
-    "concelho": null,
+    "distrito": "Lisboa",
+    "concelho": "Cascais",
     "freguesia": null,
-    "city": "Parede - Jardins da Parede",
+    "city": "Cascais",
     "zone": "Parede",
     "morada": "Praceta António Vicente 2A R/C, Alto do Murtal, 2775-073 Parede",
     "codigo_postal": "2775-073",
@@ -40490,6 +40490,7 @@ const barbearias = [
       }
     },
     "observacoes": null,
+    "nota_interna": "Pedido do dono no formulário (22/12/2026, 3 envios, e 24/12): a barbearia não fica nos Jardins da Parede mas no Murtal, Parede; city passou de \"Parede - Jardins da Parede\" a Cascais (concelho, CP 2775-073), zone Parede, a 26/12/2026. WhatsApp confirmado (whatsapp: sim).",
     "coords": [
       38.7018957,
       -9.3632395
