@@ -9,7 +9,7 @@
  * catálogo: tudo entre <main> e OC-CATEGORY-ALL-START (hero, destaques, por pessoa, por tipo, guias)
  * e entre OC-CATEGORY-ALL-END e o aviso de afiliado (FAQ e CTA final). O catálogo e o aviso ficam.
  * Produtos (nome, imagem, alt, link Amazon) lidos de commerce-products-a/b.js.
- * Depois do Natal: trocar SEASON (flag, hero e nota) — o title e a description não falam do Natal
+ * Época atual (26/12/2026): anos e Dia do Pai. Antes do Natal (novembro): voltar a SEASON de Natal (flag, hero e nota) e às perguntas do Natal na FAQ — o title e a description não falam do Natal
  * de propósito, para não mudar a página para o Google duas vezes por ano.
  */
 const fs = require("fs");
@@ -38,10 +38,10 @@ const TITLE = "Prendas para homem: kits de barba e packs para oferecer | OndeCor
 const DESCRIPTION = "Prendas para homem que ele vai usar: kits de barba, aparadores, máquinas de barbear e packs de rosto, escolhidos por pessoa — pai, marido, jovem ou amigo secreto.";
 
 const SEASON = {
-  flag: "Especial Natal",
-  lede: "Prendas de Natal escolhidas pelo que ele vai usar todas as manhãs: kits de barba, aparadores, máquinas de barbear e packs de rosto. Escolhe pela pessoa e vê os detalhes antes de ir à Amazon.es.",
-  noteTitle: "Compra a tempo do Natal",
-  noteText: "Em dezembro as entregas para Portugal demoram mais. Confirma a data prevista e quem vende na página da Amazon.es antes de encomendar."
+  flag: "Anos e Dia do Pai",
+  lede: "Prendas escolhidas pelo que ele vai usar todas as manhãs, para os anos, o Dia do Pai (19 de março) ou só porque sim: kits de barba, aparadores, máquinas de barbear e packs de rosto. Escolhe pela pessoa e vê os detalhes antes de ir à Amazon.es.",
+  noteTitle: "Confirma antes de encomendar",
+  noteText: "Vê a data de entrega prevista para Portugal e quem vende na página da Amazon.es antes de encomendar, sobretudo se a prenda tem dia marcado."
 };
 
 // Destaques: múltiplo de 4 (grelha de 4 colunas)
@@ -53,7 +53,7 @@ const TOP = [
   ["philips-oneblade-360-qp2724", "Barba de poucos dias", "Apara, contorna e rapa com a mesma lâmina; usa-se no duche"],
   ["panasonic-er-gn30", "Prenda pequena e útil", "Aparador de nariz e orelhas, lavável debaixo da torneira"],
   ["loreal-men-expert-power-age-3-em-1", "Pack de rosto", "Creme, sérum e contorno de olhos anti-idade com ácido hialurónico"],
-  ["nivea-men-pack-neceser", "Pack do dia a dia", "Creme de rosto, creme em lata, after shave e desodorizante"]
+  ["nivea-men-sensitive-set", "Pack de barbear", "Espuma, after shave e desodorizante numa bolsa de viagem"]
 ];
 
 const PEOPLE = [
@@ -62,9 +62,9 @@ const PEOPLE = [
   { who: "Para o marido ou o namorado", text: "Se já trata da barba, um aparador que também faça nariz e orelhas; se também apara o corpo, um OneBlade Pro.",
     items: ["philips-mg3930-series-3000", "philips-oneblade-pro-360"], guide: ["../../revista/presentes-para-namorado-ideias/", "Presentes para o namorado"] },
   { who: "Para um rapaz de 18 a 25 anos", text: "O primeiro aparador a sério ou um produto de cabelo para o penteado de todos os dias.",
-    items: ["philips-oneblade-360-qp2724", "american-crew-fiber"], guide: ["../../revista/prendas-de-natal-para-homem/", "Prendas de Natal para homem"] },
-  { who: "Para o amigo secreto", text: "Pequeno, útil e que ninguém compra para si. Confirma o preço do dia se há um valor combinado.",
-    items: ["proraso-balsamo-barba", "viking-revolution-beard-oil"], guide: ["../../revista/prendas-de-natal-para-homem/#amigo-secreto", "Mais prendas pequenas"] }
+    items: ["philips-oneblade-360-qp2724", "american-crew-fiber"], guide: ["../../revista/prendas-de-natal-para-homem/#por-idade", "Prendas por idade"] },
+  { who: "Para um colega ou amigo", text: "Pequeno, útil e que ninguém compra para si: um bálsamo ou um óleo de barba.",
+    items: ["proraso-balsamo-barba", "viking-revolution-beard-oil"], guide: ["../../revista/melhor-kit-de-barba-para-oferecer/", "Kits de barba para oferecer"] }
 ];
 
 const TYPES = [
@@ -75,18 +75,18 @@ const TYPES = [
 ];
 
 const GUIDES = [
-  ["../../revista/prendas-de-natal-para-homem/", "Prendas de Natal para homem que ele vai mesmo usar", "Ler guia"],
   ["../../revista/o-que-oferecer-ao-pai/", "O que oferecer ao pai: prendas que ele vai mesmo usar", "Ler guia"],
+  ["../../revista/presentes-para-namorado-ideias/", "Presentes para o namorado que ele vai mesmo usar", "Ler guia"],
   ["../../revista/melhor-kit-de-barba-para-oferecer/", "Melhor kit de barba para oferecer", "Ler guia"]
 ];
 
 const FAQ = [
-  ["Que prenda oferecer a um homem no Natal?", "Algo que ele use todos os dias: um kit de barba se tem barba e não tem rotina, um aparador ou máquina de barbear melhor do que a que tem, ou um pack de cuidado de rosto."],
+  ["Que prenda oferecer a um homem?", "Algo que ele use todos os dias: um kit de barba se tem barba e não tem rotina, um aparador ou máquina de barbear melhor do que a que tem, ou um pack de cuidado de rosto."],
   ["É melhor oferecer um kit ou uma máquina?", "Se não sabes o que ele usa, um kit de barba é mais seguro: explica-se sozinho e já vem pronto a oferecer. Se sabes que a máquina dele está velha, uma máquina nova do mesmo tipo é a prenda que mais se nota."],
   ["Que prenda dar ao pai?", "Uma máquina de barbear elétrica nova, do mesmo tipo da que ele usa (rede ou rotativa), e um aparador de nariz e orelhas para juntar."],
-  ["O que oferecer no amigo secreto a um homem?", "Algo pequeno e útil, como um bálsamo ou óleo de barba. Se há um valor combinado, confirma o preço do dia na Amazon.es antes de escolher."],
-  ["As prendas chegam a tempo do Natal?", "Depende do vendedor e da data da encomenda. Na página do produto da Amazon.es aparece a data de entrega prevista para Portugal; em dezembro, encomenda com margem."],
-  ["E se ele não gostar da prenda?", "As devoluções seguem a política da Amazon.es e do vendedor indicada na página do produto. A Amazon costuma alargar o prazo de devolução das compras de Natal; confirma as datas deste ano antes de comprar."]
+  ["Quando é o Dia do Pai?", "Em Portugal, a 19 de março. Se a prenda tem de chegar nesse dia, confirma a data de entrega na página da Amazon.es com uma semana de margem."],
+  ["As prendas chegam a tempo?", "Depende do vendedor e da data da encomenda. Na página do produto da Amazon.es aparece a data de entrega prevista para Portugal."],
+  ["E se ele não gostar da prenda?", "As devoluções seguem a política da Amazon.es e do vendedor indicada na página do produto. Confirma o prazo antes de comprar."]
 ];
 
 // ── HTML ─────────────────────────────────────────────────────────────
