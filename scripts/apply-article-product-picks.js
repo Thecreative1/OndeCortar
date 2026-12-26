@@ -248,7 +248,7 @@ const PICKS = {
       ["oukzon-kit-barba-10-em-1", "Com condicionador", "Champô e condicionador de barba, óleo, bálsamo e ferramentas para dar forma."],
       ["viking-escova-kit", "Só as ferramentas", "Escova, pente e tesoura, para quem já tem óleo ou bálsamo."],
       ["king-c-gillette-beard-trimmer-pro", "Barba curta", "Aparador sem fios com roda de 40 comprimentos e pentes de degradê."],
-      ["king-c-rotina", "Faz a barba todos os dias", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."]
+      ["king-c-dupla", "Faz a barba todos os dias", "Máquina de segurança em metal com 5 lâminas, para o barbear clássico."]
     ]
   },
   "o-que-oferecer-ao-pai": {
@@ -258,7 +258,7 @@ const PICKS = {
       ["philips-s5465-series-5000", "Máquina rotativa", "27 lâminas autoafiáveis e cabeças flexíveis a 360°, a seco ou no duche."],
       ["remington-mb320c", "Barba ou bigode", "Lâminas de cerâmica sem óleo e janela que mostra o comprimento."],
       ["panasonic-er-gn30", "Prenda pequena", "Aparador de nariz e orelhas com lâmina de fio duplo, lavável."],
-      ["king-c-rotina", "Faz a barba à lâmina", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
+      ["king-c-dupla", "Faz a barba à lâmina", "Máquina de segurança em metal com 5 lâminas, para o barbear clássico."],
       ["loreal-men-expert-power-age-3-em-1", "Pai que tem tudo", "Creme, sérum e contorno de olhos anti-idade com ácido hialurónico."]
     ]
   },
@@ -269,7 +269,7 @@ const PICKS = {
       ["philips-mg3930-series-3000", "Marido ou namorado", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["philips-oneblade-360-qp2724", "18 a 25 anos", "Apara, contorna e rapa com a mesma lâmina; pentes de 1, 3 e 5 mm."],
       ["oukzon-kit-barba-10-em-1", "Barba sem rotina", "Kit 10 em 1 com champô, condicionador, óleo, bálsamo e ferramentas."],
-      ["king-c-rotina", "Original", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
+      ["king-c-dupla", "Original", "Máquina de segurança em metal com 5 lâminas, para o barbear clássico."],
       ["proraso-balsamo-barba", "Amigo secreto", "Bálsamo de barba de uma marca italiana de barbearia desde 1948."]
     ]
   },
@@ -279,7 +279,7 @@ const PICKS = {
       ["viking-sandalwood", "Barba sem rotina", "Champô, condicionador, óleo, bálsamo e pente, com aroma a sândalo."],
       ["philips-mg3930-series-3000", "Barba já tratada", "7 acessórios para barba, cabelo curto, nariz e orelhas."],
       ["philips-hc5650-series-5000", "Corta o cabelo em casa", "28 comprimentos numa roda, lâminas autoafiáveis e 90 minutos sem fio."],
-      ["king-c-rotina", "Gosta de rituais", "Máquina de segurança, pincel, creme e amaciador num conjunto clássico."],
+      ["king-c-dupla", "Gosta de rituais", "Máquina de segurança em metal com 5 lâminas, para o barbear clássico."],
       ["braun-aio7545-series-7", "Prático", "12 em 1 para barba, cabelo, orelhas, nariz e corpo."],
       ["panasonic-er-gn30", "Presente pequeno", "Aparador de nariz e orelhas com lâmina protegida e lavável."]
     ]

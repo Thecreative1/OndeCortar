@@ -48,7 +48,7 @@ const SEASON = {
 const TOP = [
   ["oukzon-kit-barba-10-em-1", "Kit de barba completo", "Champô, condicionador, óleo e bálsamo com escova, pentes e tesoura"],
   ["viking-escova-kit", "Para pentear a barba", "Escova, pente e tesoura de barba num só conjunto"],
-  ["king-c-rotina", "Barbear clássico", "Máquina de segurança, pincel, creme e amaciador num só conjunto"],
+  ["king-c-dupla", "Barbear clássico", "Máquina de segurança em metal com 5 lâminas de duplo gume"],
   ["philips-mg3930-series-3000", "Para quem já tem barba", "7 acessórios para barba, cabelo, nariz e orelhas"],
   ["philips-oneblade-360-qp2724", "Barba de poucos dias", "Apara, contorna e rapa com a mesma lâmina; usa-se no duche"],
   ["panasonic-er-gn30", "Prenda pequena e útil", "Aparador de nariz e orelhas, lavável debaixo da torneira"],

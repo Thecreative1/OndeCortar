@@ -288,7 +288,7 @@ const DECISION_TABLES = {
   "melhor-kit-de-barba-para-comecar-sem-comprar-as-cegas": [
     ["oukzon-kit-barba-10-em-1", "Base mais completa"],
     ["viking-sandalwood", "Qualidade de produto"],
-    ["king-c-rotina", "Barbear clássico"]
+    ["king-c-dupla", "Barbear clássico"]
   ],
   "creme-espuma-ou-gel-de-barbear-qual-escolher": [
     ["gillette-labs-gel", "Rotina rápida"],
