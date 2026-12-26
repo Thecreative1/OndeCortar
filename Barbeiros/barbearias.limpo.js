@@ -9542,10 +9542,11 @@ const barbearias = [
     "data_confidence": "high",
     "needs_review": false,
     "location_flags": [],
-    "telefone": "+351 962 248 966",
+    "telefone": "+351 928 456 359",
+    "whatsapp": "+351 928 456 359",
     "email": null,
-    "website": "https://www.fresha.com/pt/lvp/cannon-barber-rua-cidade-de-ponta-delgada-montijo-vwyvnY",
-    "instagram": null,
+    "website": "https://cannonbarber.duckdev.pt/",
+    "instagram": "https://www.instagram.com/cannon_barber/",
     "facebook": null,
     "google_maps": null,
     "horario": "Seg-Sex 9h30-20h; Sáb 9h-20h",
@@ -9554,7 +9555,18 @@ const barbearias = [
       "url": "https://www.fresha.com/pt/lvp/cannon-barber-rua-cidade-de-ponta-delgada-montijo-vwyvnY",
       "data": "2026-10-01"
     },
+    "precos": {
+      "corte": 13,
+      "barba": 10,
+      "corte_barba": 18,
+      "fonte": {
+        "nome": "Barbearia",
+        "url": null,
+        "data": "2026-12-20"
+      }
+    },
     "observacoes": null,
+    "nota_interna": "Atualizada pelo dono no formulário a 20/12/2026 (corrigir-dados): telemóvel 928 456 359 (antes 962 248 966, do Fresha), WhatsApp confirmado (whatsapp: sim), site próprio de marcações cannonbarber.duckdev.pt (substitui a página /lvp/ do Fresha, que não marca) com o Instagram cannon_barber, e preços. Horário do formulário vazio: fica o do Fresha.",
     "coords": [
       38.7103134,
       -8.9857078
@@ -9563,7 +9575,7 @@ const barbearias = [
     "fontes": [
       "https://www.fresha.com/pt/lvp/cannon-barber-rua-cidade-de-ponta-delgada-montijo-vwyvnY"
     ],
-    "ultima_validacao": "2026-10-28",
+    "ultima_validacao": "2026-12-20",
     "mostrar_no_mapa": true,
     "qualidade_ficha": "alta"
   },
@@ -40454,6 +40466,7 @@ const barbearias = [
     "morada": "Praceta António Vicente 2A R/C, Alto do Murtal, 2775-073 Parede",
     "codigo_postal": "2775-073",
     "telefone": "+351 961 540 429",
+    "whatsapp": "+351 961 540 429",
     "email": null,
     "website": null,
     "instagram": "https://www.instagram.com/barber.shop.nobre",
