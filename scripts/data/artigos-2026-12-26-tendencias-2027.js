@@ -25,7 +25,7 @@ module.exports = [
     description: "Low taper, crop texturizado, French crop, mullet moderno, buzz cut, caracóis e cortes médios: 15 cortes para 2027 e como pedir cada um ao barbeiro.",
     schemaDescription: "Quinze cortes de cabelo masculino para 2027, com o tipo de cabelo indicado, a manutenção e a frase para pedir cada um ao barbeiro.",
     image: "imagens/revista/tendencias-cortes-2027.jpg",
-    imageAlt: "Barbeiro de luvas pretas a acertar com a máquina o corte de um cliente de cabelo encaracolado, numa barbearia com luz baixa",
+    imageAlt: "Rapaz com o cabelo encaracolado e texturizado em cima e as laterais curtas, à luz quente do fim de tarde",
     readMinutes: 9,
     criteria: "Previsões editoriais a partir de tendências publicadas em 2026; não é um ranking de popularidade nem um inquérito em Portugal.",
     lede: "Um bom corte de cabelo não precisa de ser complicado. Precisa de se adaptar ao teu rosto, ao teu tipo de cabelo e à forma como vives o dia a dia. E, se estás a pensar mudar de visual em 2027, há boas razões para olhar para além do degradê tradicional.",

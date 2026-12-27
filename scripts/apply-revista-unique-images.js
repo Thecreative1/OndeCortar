@@ -28,7 +28,7 @@ const NEW_HEROES = {
   "champo-anticaspa-homem-qual-escolher": ["champo-anticaspa-homem.jpg", "Homem no duche, de perfil, a ler o rótulo de um frasco de champô"],
   "cabelos-brancos-homem-como-disfarcar": ["cabelos-brancos-homem.jpg", "Homem de meia-idade com o cabelo grisalho curto e pera branca, ao ar livre junto a um rio"],
   "laminas-gillette-fusion5-proglide-ou-mach3": ["laminas-gillette.jpg", "Homem com espuma de barbear no rosto a fazer a barba com uma máquina de lâminas, à frente de um espelho redondo"],
-  "cortes-de-cabelo-masculino-tendencias": ["tendencias-cortes-2027.jpg", "Barbeiro de luvas pretas a acertar com a máquina o corte de um cliente de cabelo encaracolado, numa barbearia com luz baixa"],
+  "cortes-de-cabelo-masculino-tendencias": ["tendencias-cortes-2027.jpg", "Rapaz com o cabelo encaracolado e texturizado em cima e as laterais curtas, à luz quente do fim de tarde"],
   "po-texturizante-e-spray-de-sal-cabelo-homem": ["po-texturizante-cabelo-homem.jpg", "Homem de casaco de ganga, com o cabelo penteado para o lado com volume e textura e os lados curtos"],
   "tinta-para-barba-como-pintar-a-barba-branca": ["tinta-para-barba.jpg", "Homem de meia-idade com barba aparada e grisalha, de casaco claro, a olhar para a câmara"],
   "como-aparar-pelos-intimos-masculinos": ["aparar-pelos-intimos-masculinos.jpg", "Duas toalhas de banho dobradas, uma vermelha e outra azul, sobre uma mesa branca"],
