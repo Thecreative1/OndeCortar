@@ -5638,3 +5638,23 @@ body[data-page="store"] section[id] { scroll-margin-top: 112px; }
   body[data-page="store"] section[id] { scroll-margin-top: 100px; }
 }
 /* OC-STORE-ANCORAS-END */
+
+/* OC-CAT-DESTAQUE-START — páginas de categoria da revista (data-page="hub"): o cartão de destaque
+   esticava até à altura da lista "Continuar a ler" (até 5 700 px nos guias de compra), com a foto
+   perdida num quadro vazio. Agora fica com a altura do conteúdo e acompanha a lista ao descer. 2026-12-27. */
+@media (min-width: 1041px) {
+  body[data-page="hub"] .magazine-editorial-grid { align-items: start; }
+  body[data-page="hub"] .magazine-feature-card {
+    position: sticky;
+    top: 112px;
+    align-items: start;
+  }
+  body[data-page="hub"] .magazine-feature-media .article-thumb { height: auto; }
+  body[data-page="hub"] .magazine-feature-media .article-thumb img {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+  }
+}
+/* OC-CAT-DESTAQUE-END */
