@@ -33,6 +33,32 @@ function escapeHtml(value) {
 
 // [slug do produto, etiqueta, nota]
 const PICKS = {
+  "como-tirar-pelos-das-costas-sozinho": {
+    title: "Para as costas",
+    items: [
+      ["philips-bodygroom-bg5480-series-5000", "A nossa escolha", "Acessório dobrável para as costas e pentes de 2, 3 e 5 mm."],
+      ["veet-men-creme-depilatorio-corpo", "Pele lisa", "Creme de 400 ml para o corpo. Pede ajuda para o espalhar."],
+      ["philips-bodygroom-bg3480", "Se tens quem te ajude", "Pentes de 2 e 3 mm, sem o acessório para as costas."]
+    ]
+  },
+  "gillettelabs-fusion5-ou-proglide-qual-compensa": {
+    title: "Máquina e recargas Gillette",
+    items: [
+      ["gillettelabs-maquina-barra-esfoliante-8-recargas", "Para começar do zero", "Barra esfoliante, 8 recargas e suporte magnético."],
+      ["gillette-proglide-recargas", "Já tens cabo Fusion5 ou ProGlide", "5 lâminas, até 30 barbeados por recarga, segundo a marca."],
+      ["gillette-skinguard-sensitive-recargas", "Pele sensível", "2 lâminas com proteção. Cabos Fusion e ProGlide."],
+      ["gillette-mach3-recargas", "Já tens cabo Mach3", "3 lâminas. Só servem em cabos Mach3."]
+    ]
+  },
+  "philips-multigroom-3000-5000-ou-7000-qual-escolher": {
+    title: "As três séries, lado a lado",
+    items: [
+      ["philips-mg5951-series-5000", "A nossa escolha", "11 acessórios, 120 minutos de bateria e corpo incluído."],
+      ["philips-mg3930-series-3000", "Só para a barba", "7 acessórios e 60 minutos de bateria."],
+      ["philips-mg7931-series-7000", "Barba curta ao milímetro", "16 acessórios e pente com passos de 0,2 mm."],
+      ["philips-nt3650-aparador-nariz", "Só nariz e orelhas", "Aparelho pequeno, com pilha AA. Descontinuado: enquanto houver stock."]
+    ]
+  },
   "como-disfarcar-a-calvicie-fibras-capilares": {
     title: "Para disfarçar ou rapar",
     items: [
@@ -440,6 +466,21 @@ const PICKS = {
 
 // Barra fixa mobile nos guias de compra: produto + id da secção depois da qual aparece
 const STICKY = {
+  "como-tirar-pelos-das-costas-sozinho": {
+    product: "philips-bodygroom-bg5480-series-5000",
+    label: "A nossa escolha",
+    after: "aparador"
+  },
+  "gillettelabs-fusion5-ou-proglide-qual-compensa": {
+    product: "gillettelabs-maquina-barra-esfoliante-8-recargas",
+    label: "A nossa escolha",
+    after: "comparacao"
+  },
+  "philips-multigroom-3000-5000-ou-7000-qual-escolher": {
+    product: "philips-mg5951-series-5000",
+    label: "A nossa escolha",
+    after: "comparacao"
+  },
   "como-aparar-pelos-intimos-masculinos": {
     product: "philips-bodygroom-bg3480",
     label: "A nossa escolha",

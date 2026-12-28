@@ -16,7 +16,7 @@ module.exports = [
     strengths: ["acessório dobrável com vários ajustes para chegar às costas", "corta até 0,2 mm sem pente, com proteção pensada também para a zona íntima", "100% à prova de água e até 100 minutos de bateria, segundo a Philips"],
     limits: ["só tem pentes de 2, 3 e 5 mm: não serve para aparar a barba comprida nem cortar o cabelo", "se não precisas de chegar às costas, a BG3480 da Série 3000 usa o mesmo tipo de proteção e chega"],
     categories: ["trimmers-e-shavers"],
-    articles: ["aparador-corporal-masculino-qual-escolher", "como-aparar-pelos-intimos-masculinos", "pelos-encravados-como-evitar"],
+    articles: ["como-tirar-pelos-das-costas-sozinho", "aparador-corporal-masculino-qual-escolher", "como-aparar-pelos-intimos-masculinos"],
     related: ["philips-bodygroom-bg3480", "philips-oneblade-360-face-body-qp2824", "veet-men-creme-depilatorio-corpo"]
   },
   {
@@ -29,7 +29,7 @@ module.exports = [
     strengths: ["traz 8 recargas e suporte magnético, além da máquina", "barra esfoliante que passa antes das 5 lâminas", "cabeça 2D FlexDisc que acompanha os contornos do rosto"],
     limits: ["só aceita recargas GilletteLabs: as Fusion5, ProGlide e Mach3 não servem neste cabo", "a Gillette indica-a só para o rosto; para o corpo tem uma versão própria"],
     categories: ["navalhas-e-laminas"],
-    articles: ["laminas-gillette-fusion5-proglide-ou-mach3", "como-reduzir-irritacao-ao-fazer-a-barba", "creme-espuma-ou-gel-de-barbear-qual-escolher"],
+    articles: ["gillettelabs-fusion5-ou-proglide-qual-compensa", "laminas-gillette-fusion5-proglide-ou-mach3", "como-reduzir-irritacao-ao-fazer-a-barba"],
     related: ["gillette-proglide-recargas", "gillette-skinguard-sensitive-recargas", "gillette-labs-gel"]
   },
   {
@@ -55,7 +55,7 @@ module.exports = [
     strengths: ["11 acessórios para barba, cabelo, nariz, orelhas e corpo", "120 minutos de bateria de iões de lítio, segundo a marca", "sensor que lê a densidade da barba e lâminas de aço que não precisam de óleo"],
     limits: ["comprimentos só até 16 mm: não serve para manter cabelo comprido", "carrega por USB-A e não traz adaptador de corrente"],
     categories: ["trimmers-e-shavers"],
-    articles: ["aparador-multifuncoes-ou-maquina-profissional-qual-compensa-mais", "melhor-aparador-de-barba", "como-aparar-a-barba-em-casa"],
+    articles: ["philips-multigroom-3000-5000-ou-7000-qual-escolher", "melhor-aparador-de-barba", "aparador-multifuncoes-ou-maquina-profissional-qual-compensa-mais"],
     related: ["philips-mg3930-series-3000", "philips-mg7931-series-7000", "braun-series-5-aio5545"]
   },
   {
