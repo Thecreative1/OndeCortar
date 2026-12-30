@@ -37,6 +37,7 @@ const PICKS = {
     title: "Para as costas",
     items: [
       ["philips-bodygroom-bg5480-series-5000", "A nossa escolha", "Acessório dobrável para as costas e pentes de 2, 3 e 5 mm."],
+      ["philips-bodygroom-bg7480-series-7000", "Para o corpo todo", "Também chega às costas. Duas cabeças, luz e pentes até 7 mm."],
       ["veet-men-creme-depilatorio-corpo", "Pele lisa", "Creme de 400 ml para o corpo. Pede ajuda para o espalhar."],
       ["philips-bodygroom-bg3480", "Se tens quem te ajude", "Pentes de 2 e 3 mm, sem o acessório para as costas."]
     ]
